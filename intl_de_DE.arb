@@ -1243,5 +1243,5 @@
   "relativeYearsAgo": "{count, plural, one{vor einem Jahr} other{vor {count} Jahren}}",
   "connectXSignInNote": "Das Verbinden von X ändert nichts an deiner Anmeldung. Melde dich weiter mit der Methode an, mit der du dein Wallet eingerichtet hast. Wenn du dich stattdessen mit X anmeldest, kann sich ein anderes Wallet öffnen.",
   "nftsLoadFailed": "Deine NFTs konnten nicht geladen werden",
-  "doginalsNotShownNote": "Doginals (Dogecoin-Inskriptionen) werden in MyDoge derzeit nicht angezeigt. Doginals, die an deine Dogecoin-Adresse gesendet wurden, befinden sich weiterhin on-chain an dieser Adresse."
+  "doginalsNotShownNote": "Doginals (Dogecoin-Inscriptions) werden in MyDoge derzeit nicht angezeigt. Das entfernt sie nicht von deiner Dogecoin-Adresse."
 }

@@ -3763,5 +3763,5 @@
   "relativeYearsAgo": "{count, plural, one{{count} год назад} few{{count} года назад} many{{count} лет назад} other{{count} года назад}}",
   "connectXSignInNote": "Подключение X не меняет способ входа. Продолжайте входить тем способом, с которым вы создали кошелек. Если войти через X, может открыться другой кошелек.",
   "nftsLoadFailed": "Не удалось загрузить ваши NFT",
-  "doginalsNotShownNote": "Сейчас MyDoge не показывает Doginals (инскрипции Dogecoin). Doginals, отправленные на ваш адрес Dogecoin, по-прежнему находятся на нём в блокчейне."
+  "doginalsNotShownNote": "Сейчас MyDoge не показывает Doginals (инскрипции Dogecoin). Это не удаляет их с вашего адреса Dogecoin."
 }

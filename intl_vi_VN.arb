@@ -3763,5 +3763,5 @@
   "relativeYearsAgo": "{count, plural, other{{count} năm trước}}",
   "connectXSignInNote": "Kết nối X không thay đổi cách bạn đăng nhập. Hãy tiếp tục dùng phương thức đăng nhập bạn đã dùng để thiết lập ví. Nếu đăng nhập bằng X thay vào đó, một ví khác có thể được mở.",
   "nftsLoadFailed": "Không thể tải NFT của bạn",
-  "doginalsNotShownNote": "Hiện tại MyDoge không hiển thị Doginals (inscription Dogecoin). Các Doginals đã gửi đến địa chỉ Dogecoin của bạn vẫn nằm ở địa chỉ đó trên chuỗi."
+  "doginalsNotShownNote": "Hiện tại MyDoge không hiển thị Doginals (inscription Dogecoin). Điều đó không xóa chúng khỏi địa chỉ Dogecoin của bạn."
 }
