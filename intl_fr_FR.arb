@@ -3029,5 +3029,6 @@
   "relativeDaysAgo": "{count, plural, one{il y a un jour} other{il y a {count} jours}}",
   "relativeMonthsAgo": "{count, plural, one{il y a un mois} other{il y a {count} mois}}",
   "relativeYearsAgo": "{count, plural, one{il y a un an} other{il y a {count} ans}}",
-  "connectXSignInNote": "Connecter X ne change pas votre façon de vous connecter. Continuez d’utiliser la méthode avec laquelle vous avez créé votre portefeuille. Vous connecter avec X à la place peut ouvrir un autre portefeuille."
+  "connectXSignInNote": "Connecter X ne change pas votre façon de vous connecter. Continuez d’utiliser la méthode avec laquelle vous avez créé votre portefeuille. Vous connecter avec X à la place peut ouvrir un autre portefeuille.",
+  "nftsLoadFailedRetry": "Impossible de charger vos NFT. Vérifiez votre connexion et réessayez."
 }
