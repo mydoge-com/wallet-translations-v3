@@ -3030,5 +3030,5 @@
   "relativeMonthsAgo": "{count, plural, other{{count}か月前}}",
   "relativeYearsAgo": "{count, plural, other{{count}年前}}",
   "connectXSignInNote": "X を接続しても、ログイン方法は変わりません。ウォレットを作成したときのログイン方法を引き続きご利用ください。代わりに X でログインすると、別のウォレットが開くことがあります。",
-  "nftsLoadFailedRetry": "NFT を読み込めませんでした。接続を確認してもう一度お試しください。"
+  "nftsLoadFailed": "NFT を読み込めませんでした"
 }

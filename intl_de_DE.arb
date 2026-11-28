@@ -1242,5 +1242,5 @@
   "relativeMonthsAgo": "{count, plural, one{vor einem Monat} other{vor {count} Monaten}}",
   "relativeYearsAgo": "{count, plural, one{vor einem Jahr} other{vor {count} Jahren}}",
   "connectXSignInNote": "Das Verbinden von X ändert nichts an deiner Anmeldung. Melde dich weiter mit der Methode an, mit der du dein Wallet eingerichtet hast. Wenn du dich stattdessen mit X anmeldest, kann sich ein anderes Wallet öffnen.",
-  "nftsLoadFailedRetry": "Wir konnten deine NFTs nicht laden. Prüfe deine Verbindung und versuche es erneut."
+  "nftsLoadFailed": "Deine NFTs konnten nicht geladen werden"
 }

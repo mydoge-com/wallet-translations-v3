@@ -3762,5 +3762,5 @@
   "relativeMonthsAgo": "{count, plural, one{hace un mes} other{hace {count} meses}}",
   "relativeYearsAgo": "{count, plural, one{hace un año} other{hace {count} años}}",
   "connectXSignInNote": "Conectar X no cambia cómo inicias sesión. Sigue usando el método con el que configuraste tu billetera. Si inicias sesión con X en su lugar, podría abrirse otra billetera.",
-  "nftsLoadFailedRetry": "No hemos podido cargar tus NFT. Revisa tu conexión e inténtalo de nuevo."
+  "nftsLoadFailed": "No hemos podido cargar tus NFT"
 }
