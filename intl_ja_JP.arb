@@ -3030,5 +3030,7 @@
   "relativeMonthsAgo": "{count, plural, other{{count}か月前}}",
   "relativeYearsAgo": "{count, plural, other{{count}年前}}",
   "connectXSignInNote": "X を接続しても、ログイン方法は変わりません。ウォレットを作成したときのログイン方法を引き続きご利用ください。代わりに X でログインすると、別のウォレットが開くことがあります。",
-  "nftsLoadFailed": "NFT を読み込めませんでした"
+  "nftsLoadFailed": "NFT を読み込めませんでした",
+  "supportedNftsInfo": "ここに表示される NFT",
+  "supportedNftsDesc": "Collections には、Ethereum、Base、BNB Chain、Arbitrum One、Optimism、Polygon、Robinhood Chain、DogeOS Chikyu テストネット上の NFT が表示されます。\n\nDoginals（Dogecoin インスクリプション）と DRC-20 トークンは MyDoge では対応していません。表示されなくても、Dogecoin アドレスから消えるわけではありません。"
 }

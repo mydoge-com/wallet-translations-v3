@@ -1290,5 +1290,13 @@
   "nftsLoadFailed": "We couldn't load your NFTs",
   "@nftsLoadFailed": {
     "description": "Message on the wallet's Collections tab when the NFT list fails to load, shown above a Try again button. It can fail on a working connection when one chain's NFT service is down, so it doesn't tell the user to check their connection. Keep it short: it sits on one line above the button."
+  },
+  "supportedNftsInfo": "Which NFTs show here",
+  "@supportedNftsInfo": {
+    "description": "Screen-reader label of the info button next to the wallet's Collections tab, and the title of the bottom sheet it opens."
+  },
+  "supportedNftsDesc": "Collections shows your NFTs on Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain and the DogeOS Chikyu testnet.\n\nDoginals (Dogecoin inscriptions) and DRC-20 tokens aren't supported in MyDoge. Not showing them doesn't remove them from your Dogecoin address.",
+  "@supportedNftsDesc": {
+    "description": "Body of the bottom sheet opened by the info button next to the wallet's Collections tab; its title is supportedNftsInfo. Lists the networks Collections shows. Must not promise Doginals will be supported, and must not say they are safe or still on-chain: only that not showing them doesn't remove them."
   }
 }
