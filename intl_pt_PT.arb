@@ -3766,5 +3766,12 @@
   "walletResumeFailedMessage": "Tem sessão iniciada, mas não conseguimos abrir a sua carteira neste momento. Tente novamente dentro de instantes ou saia e volte a iniciar sessão da mesma forma que antes. Sair não elimina a sua carteira.",
   "nftsLoadFailed": "Não foi possível carregar os seus NFT",
   "supportedNftsInfo": "Que NFT aparecem aqui",
-  "supportedNftsDesc": "Em Coleções, vê os seus NFT em Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain e na testnet Chikyu da DogeOS.\n\nOs Doginals (inscrições de Dogecoin) e os tokens DRC-20 não são suportados no MyDoge. O facto de não serem mostrados não os remove do seu endereço Dogecoin."
+  "supportedNftsDesc": "Em Coleções, vê os seus NFT em Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain e na testnet Chikyu da DogeOS.\n\nOs Doginals (inscrições de Dogecoin) e os tokens DRC-20 não são suportados no MyDoge. O facto de não serem mostrados não os remove do seu endereço Dogecoin.",
+  "signInSwitchTitle": "Mudar para {method}?",
+  "signInSwitchMessage": "Ainda não terminou de iniciar sessão com {pending}. Se mudar, esse início de sessão é cancelado, e iniciar sessão com {method} pode abrir uma carteira diferente.",
+  "signInSwitchMessageUnknown": "Ainda não terminou de iniciar sessão. Se mudar, esse início de sessão é cancelado, e iniciar sessão com {method} pode abrir uma carteira diferente.",
+  "signInSwitchFinish": "Terminar com {pending}",
+  "signInSwitchFinishUnknown": "Terminar início de sessão",
+  "signInSwitchUse": "Usar {method}",
+  "signInMethodEmail": "e-mail"
 }

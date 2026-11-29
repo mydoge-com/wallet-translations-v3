@@ -3766,5 +3766,12 @@
   "walletResumeFailedMessage": "Ви увійшли в акаунт, але зараз нам не вдалося відкрити ваш гаманець. Спробуйте ще раз трохи згодом або вийдіть і знову увійдіть тим самим способом, що й раніше. Вихід не видаляє ваш гаманець.",
   "nftsLoadFailed": "Не вдалося завантажити ваші NFT",
   "supportedNftsInfo": "Які NFT тут показуються",
-  "supportedNftsDesc": "У розділі «Колекції» показано ваші NFT у мережах Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain і тестовій мережі DogeOS Chikyu.\n\nDoginals (інскрипції Dogecoin) і токени DRC-20 не підтримуються в MyDoge. Те, що вони не показуються, не видаляє їх із вашої адреси Dogecoin."
+  "supportedNftsDesc": "У розділі «Колекції» показано ваші NFT у мережах Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain і тестовій мережі DogeOS Chikyu.\n\nDoginals (інскрипції Dogecoin) і токени DRC-20 не підтримуються в MyDoge. Те, що вони не показуються, не видаляє їх із вашої адреси Dogecoin.",
+  "signInSwitchTitle": "Змінити спосіб входу на «{method}»?",
+  "signInSwitchMessage": "Ви ще не завершили вхід через «{pending}». Якщо змінити спосіб, цей вхід буде скасовано, а вхід через «{method}» може відкрити інший гаманець.",
+  "signInSwitchMessageUnknown": "Ви ще не завершили вхід. Якщо змінити спосіб, цей вхід буде скасовано, а вхід через «{method}» може відкрити інший гаманець.",
+  "signInSwitchFinish": "Завершити через «{pending}»",
+  "signInSwitchFinishUnknown": "Завершити вхід",
+  "signInSwitchUse": "Увійти через «{method}»",
+  "signInMethodEmail": "електронна пошта"
 }

@@ -3034,5 +3034,12 @@
   "walletResumeFailedMessage": "ログインは完了していますが、現在ウォレットを開けませんでした。しばらくしてから再試行するか、ログアウトして前回と同じ方法で再度ログインしてください。ログアウトしてもウォレットは削除されません。",
   "nftsLoadFailed": "NFT を読み込めませんでした",
   "supportedNftsInfo": "ここに表示される NFT",
-  "supportedNftsDesc": "Collections には、Ethereum、Base、BNB Chain、Arbitrum One、Optimism、Polygon、Robinhood Chain、DogeOS Chikyu テストネット上の NFT が表示されます。\n\nDoginals（Dogecoin インスクリプション）と DRC-20 トークンは MyDoge では対応していません。表示されなくても、Dogecoin アドレスから消えるわけではありません。"
+  "supportedNftsDesc": "Collections には、Ethereum、Base、BNB Chain、Arbitrum One、Optimism、Polygon、Robinhood Chain、DogeOS Chikyu テストネット上の NFT が表示されます。\n\nDoginals（Dogecoin インスクリプション）と DRC-20 トークンは MyDoge では対応していません。表示されなくても、Dogecoin アドレスから消えるわけではありません。",
+  "signInSwitchTitle": "{method} に切り替えますか？",
+  "signInSwitchMessage": "{pending} でのログインがまだ完了していません。切り替えるとこのログインはキャンセルされ、{method} でログインすると別のウォレットが開くことがあります。",
+  "signInSwitchMessageUnknown": "ログインがまだ完了していません。切り替えるとこのログインはキャンセルされ、{method} でログインすると別のウォレットが開くことがあります。",
+  "signInSwitchFinish": "{pending} で完了する",
+  "signInSwitchFinishUnknown": "ログインを完了する",
+  "signInSwitchUse": "{method} を使う",
+  "signInMethodEmail": "メール"
 }

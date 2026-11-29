@@ -3766,5 +3766,12 @@
   "walletResumeFailedMessage": "Bạn đã đăng nhập, nhưng hiện chúng tôi không thể mở ví của bạn. Hãy thử lại sau giây lát, hoặc đăng xuất rồi đăng nhập lại theo cách bạn đã dùng trước đó. Đăng xuất không xóa ví của bạn.",
   "nftsLoadFailed": "Không thể tải NFT của bạn",
   "supportedNftsInfo": "NFT nào hiển thị ở đây",
-  "supportedNftsDesc": "Bộ sưu tập hiển thị NFT của bạn trên Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain và testnet DogeOS Chikyu.\n\nDoginals (inscription Dogecoin) và token DRC-20 không được hỗ trợ trong MyDoge. Việc không hiển thị không xóa chúng khỏi địa chỉ Dogecoin của bạn."
+  "supportedNftsDesc": "Bộ sưu tập hiển thị NFT của bạn trên Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain và testnet DogeOS Chikyu.\n\nDoginals (inscription Dogecoin) và token DRC-20 không được hỗ trợ trong MyDoge. Việc không hiển thị không xóa chúng khỏi địa chỉ Dogecoin của bạn.",
+  "signInSwitchTitle": "Chuyển sang {method}?",
+  "signInSwitchMessage": "Bạn chưa đăng nhập xong bằng {pending}. Nếu chuyển, lần đăng nhập đó sẽ bị hủy, và đăng nhập bằng {method} có thể mở một ví khác.",
+  "signInSwitchMessageUnknown": "Bạn chưa đăng nhập xong. Nếu chuyển, lần đăng nhập đó sẽ bị hủy, và đăng nhập bằng {method} có thể mở một ví khác.",
+  "signInSwitchFinish": "Hoàn tất bằng {pending}",
+  "signInSwitchFinishUnknown": "Hoàn tất đăng nhập",
+  "signInSwitchUse": "Dùng {method}",
+  "signInMethodEmail": "email"
 }
