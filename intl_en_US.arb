@@ -724,7 +724,7 @@
   "clickToView": "Click to view",
   "cloudBackup": "Cloud backup",
   "collections": "Collections",
-  "connectXForMyDogeTip": "Connect  X for MyDogeTip",
+  "connectXForMyDogeTip": "Connect X for MyDogeTip",
   "contact": "Contact",
   "continueWith": "Continue with",
   "continueWithApple": "Continue with Apple",
@@ -1388,6 +1388,14 @@
   "connectXProviderUnavailable": "X is temporarily unavailable. Please start Connect X again later.",
   "@connectXProviderUnavailable": {
     "description": "Connect X error when X itself was unavailable while linking (User Service answered 503). \"Connect X\" is the name of the feature in the side menu."
+  },
+  "signInDoesNotMatchSavedAccount": "This sign-in doesn't match the account on this device, so it wasn't used. Sign in again with the same account and sign-in method you used before. If you did, contact support.",
+  "@signInDoesNotMatchSavedAccount": {
+    "description": "Shown when the app asks the user to sign in again to keep using their wallet, and the sign-in doesn't match the account or sign-in method on this device. The sign-in is refused. Must not suggest another sign-in method: that could open a different, empty wallet. The last sentence is for people who did use the same account and method (for example, if the account changed on the server)."
+  },
+  "connectXNotConnectedYet": "Not connected yet",
+  "@connectXNotConnectedYet": {
+    "description": "Shown on the Connect X page under the X icon, in place of the linked X handle (\"@handle\"), while no X account is connected. Connect X links X for tips and the feed; it is not sign-in."
   },
   "supportedNftsSocialWalletNote": "Your Social Wallet has its own seed phrase and addresses. A Classic or v2 wallet's NFTs on the networks above show only while that wallet is selected. Switch to it with the dropdown above your balance, or import its seed phrase if it isn't listed.",
   "@supportedNftsSocialWalletNote": {
