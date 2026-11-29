@@ -3773,5 +3773,6 @@
   "signInSwitchFinish": "Terminar con {pending}",
   "signInSwitchFinishUnknown": "Terminar de iniciar sesión",
   "signInSwitchUse": "Usar {method}",
-  "signInMethodEmail": "correo electrónico"
+  "signInMethodEmail": "correo electrónico",
+  "signInLastUsed": "Último usado"
 }

@@ -3773,5 +3773,6 @@
   "signInSwitchFinish": "{pending}(으)로 완료",
   "signInSwitchFinishUnknown": "로그인 완료하기",
   "signInSwitchUse": "{method} 사용",
-  "signInMethodEmail": "이메일"
+  "signInMethodEmail": "이메일",
+  "signInLastUsed": "최근 사용"
 }

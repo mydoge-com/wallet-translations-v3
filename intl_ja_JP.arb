@@ -3041,5 +3041,6 @@
   "signInSwitchFinish": "{pending} で完了する",
   "signInSwitchFinishUnknown": "ログインを完了する",
   "signInSwitchUse": "{method} を使う",
-  "signInMethodEmail": "メール"
+  "signInMethodEmail": "メール",
+  "signInLastUsed": "前回使用"
 }

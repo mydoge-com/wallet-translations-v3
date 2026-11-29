@@ -3773,5 +3773,6 @@
   "signInSwitchFinish": "Завершити через «{pending}»",
   "signInSwitchFinishUnknown": "Завершити вхід",
   "signInSwitchUse": "Увійти через «{method}»",
-  "signInMethodEmail": "електронна пошта"
+  "signInMethodEmail": "електронна пошта",
+  "signInLastUsed": "Останній вхід"
 }

@@ -1368,5 +1368,9 @@
   "signInMethodEmail": "email",
   "@signInMethodEmail": {
     "description": "Name of the email sign-in method as it is inserted into the switch sign-in sheet's title, message and buttons (signInSwitchTitle, signInSwitchMessage, signInSwitchFinish, signInSwitchUse), next to X, Google and Apple. Lowercase in English because it sits mid-sentence."
+  },
+  "signInLastUsed": "Last used",
+  "@signInLastUsed": {
+    "description": "Small badge on the main sign-in button of the login page when that button is the method the user signed in with last on this device. Keep it very short: it sits on the button's top edge."
   }
 }

@@ -3773,5 +3773,6 @@
   "signInSwitchFinish": "Hoàn tất bằng {pending}",
   "signInSwitchFinishUnknown": "Hoàn tất đăng nhập",
   "signInSwitchUse": "Dùng {method}",
-  "signInMethodEmail": "email"
+  "signInMethodEmail": "email",
+  "signInLastUsed": "Dùng lần trước"
 }
