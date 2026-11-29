@@ -1291,8 +1291,8 @@
   "@nftsLoadFailed": {
     "description": "Message on the wallet's Collections tab when the NFT list fails to load, shown above a Try again button. It can fail on a working connection when one chain's NFT service is down, so it doesn't tell the user to check their connection. Keep it short: it sits on one line above the button."
   },
-  "doginalsNotShownNote": "Doginals (Dogecoin inscriptions) aren't shown in MyDoge right now. That doesn't remove them from your Dogecoin address.",
-  "@doginalsNotShownNote": {
-    "description": "Note in the wallet Collections tab. Collections lists EVM and DogeOS NFTs only; Dogecoin L1 Doginals are not listed. Must not promise they will be shown later. Must not say they are safe or still on-chain: an inscription on a larger output can be spent by an ordinary send. Only say that not showing them doesn't remove them."
+  "supportedNftsInfo": "Which NFTs show here",
+  "@supportedNftsInfo": {
+    "description": "Screen-reader label and tooltip for the info button on the wallet's Collections tab. The button opens a help article listing the networks and NFT types the tab shows."
   }
 }

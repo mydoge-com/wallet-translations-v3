@@ -3763,5 +3763,5 @@
   "relativeYearsAgo": "{count, plural, one{hace un año} other{hace {count} años}}",
   "connectXSignInNote": "Conectar X no cambia cómo inicias sesión. Sigue usando el método con el que configuraste tu billetera. Si inicias sesión con X en su lugar, podría abrirse otra billetera.",
   "nftsLoadFailed": "No hemos podido cargar tus NFT",
-  "doginalsNotShownNote": "Por ahora, MyDoge no muestra los Doginals (inscripciones de Dogecoin). Eso no los elimina de tu dirección de Dogecoin."
+  "supportedNftsInfo": "Qué NFT se muestran aquí"
 }
