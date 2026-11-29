@@ -3041,5 +3041,6 @@
   "signInSwitchFinish": "Terminer avec {pending}",
   "signInSwitchFinishUnknown": "Terminer la connexion",
   "signInSwitchUse": "Utiliser {method}",
-  "signInMethodEmail": "e-mail"
+  "signInMethodEmail": "e-mail",
+  "signInLastUsed": "Utilisée en dernier"
 }

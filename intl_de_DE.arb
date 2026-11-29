@@ -1253,5 +1253,6 @@
   "signInSwitchFinish": "Mit {pending} abschließen",
   "signInSwitchFinishUnknown": "Anmeldung abschließen",
   "signInSwitchUse": "{method} verwenden",
-  "signInMethodEmail": "E-Mail"
+  "signInMethodEmail": "E-Mail",
+  "signInLastUsed": "Zuletzt verwendet"
 }

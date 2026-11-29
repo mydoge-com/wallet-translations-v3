@@ -3773,5 +3773,6 @@
   "signInSwitchFinish": "继续用 {pending} 登录",
   "signInSwitchFinishUnknown": "完成登录",
   "signInSwitchUse": "改用 {method}",
-  "signInMethodEmail": "电子邮件"
+  "signInMethodEmail": "电子邮件",
+  "signInLastUsed": "上次使用"
 }
