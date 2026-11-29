@@ -3779,5 +3779,6 @@
   "connectXTemporarilyUnavailable": "连接 X 暂时不可用。请稍后再试。",
   "connectXRejected": "X 拒绝了授权。请重新开始连接 X。",
   "connectXProviderUnavailable": "X 暂时不可用。请稍后重新开始连接 X。",
+  "signInDoesNotMatchSavedAccount": "此次登录与本设备上的账户不一致，因此未被使用。请使用之前的同一账户和登录方式重新登录。如果您已这样做，请联系客服。",
   "connectXNotConnectedYet": "尚未连接"
 }

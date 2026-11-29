@@ -3779,5 +3779,6 @@
   "connectXTemporarilyUnavailable": "Conectar X está temporariamente indisponível. Tente novamente mais tarde.",
   "connectXRejected": "O X recusou a autorização. Inicie novamente Conectar X.",
   "connectXProviderUnavailable": "O X está temporariamente indisponível. Inicie novamente Conectar X mais tarde.",
+  "signInDoesNotMatchSavedAccount": "Este início de sessão não corresponde à conta deste dispositivo, por isso não foi utilizado. Inicie sessão novamente com a mesma conta e o mesmo método de início de sessão que utilizou antes. Se já o fez, contacte o suporte.",
   "connectXNotConnectedYet": "Ainda não conectado"
 }

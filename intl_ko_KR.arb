@@ -3779,5 +3779,6 @@
   "connectXTemporarilyUnavailable": "X 연결을 일시적으로 사용할 수 없습니다. 잠시 후 다시 시도하세요.",
   "connectXRejected": "X에서 승인이 거부되었습니다. X 연결을 처음부터 다시 시작하세요.",
   "connectXProviderUnavailable": "X를 일시적으로 사용할 수 없습니다. 잠시 후 X 연결을 다시 시작하세요.",
+  "signInDoesNotMatchSavedAccount": "이 로그인은 이 기기의 계정과 일치하지 않아 사용되지 않았습니다. 이전과 같은 계정과 로그인 방법으로 다시 로그인하세요. 같은 계정과 로그인 방법으로 로그인했는데도 안 된다면 고객 지원에 문의하세요.",
   "connectXNotConnectedYet": "아직 연결되지 않음"
 }
