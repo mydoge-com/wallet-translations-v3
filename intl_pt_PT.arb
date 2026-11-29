@@ -3764,5 +3764,5 @@
   "connectXSignInNote": "Conectar o X não altera a forma como inicia sessão. Continue a usar o método com que configurou a sua carteira. Se iniciar sessão com o X em vez disso, pode abrir uma carteira diferente.",
   "nftsLoadFailed": "Não foi possível carregar os seus NFT",
   "supportedNftsInfo": "Que NFT aparecem aqui",
-  "supportedNftsDesc": "Coleções mostra os seus NFT em Ethereum, Base, BNB Chain, Arbitrum, Optimism, Polygon, Robinhood Chain e DogeOS.\n\nOs Doginals (inscrições de Dogecoin) e os tokens DRC-20 não são suportados no MyDoge v3. Não serem mostrados não os remove do seu endereço Dogecoin."
+  "supportedNftsDesc": "Em Coleções, vê os seus NFT em Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain e na testnet Chikyu da DogeOS.\n\nOs Doginals (inscrições de Dogecoin) e os tokens DRC-20 não são suportados no MyDoge. O facto de não serem mostrados não os remove do seu endereço Dogecoin."
 }

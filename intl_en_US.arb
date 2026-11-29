@@ -1295,7 +1295,7 @@
   "@supportedNftsInfo": {
     "description": "Screen-reader label of the info button next to the wallet's Collections tab, and the title of the bottom sheet it opens."
   },
-  "supportedNftsDesc": "Collections shows your NFTs on Ethereum, Base, BNB Chain, Arbitrum, Optimism, Polygon, Robinhood Chain and DogeOS.\n\nDoginals (Dogecoin inscriptions) and DRC-20 tokens aren't supported in MyDoge v3. Not showing them doesn't remove them from your Dogecoin address.",
+  "supportedNftsDesc": "Collections shows your NFTs on Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain and DogeOS Chikyu testnet.\n\nDoginals (Dogecoin inscriptions) and DRC-20 tokens aren't supported in MyDoge. Not showing them doesn't remove them from your Dogecoin address.",
   "@supportedNftsDesc": {
     "description": "Body of the bottom sheet opened by the info button next to the wallet's Collections tab; its title is supportedNftsInfo. Lists the networks Collections shows. Must not promise Doginals will be supported, and must not say they are safe or still on-chain: only that not showing them doesn't remove them."
   }

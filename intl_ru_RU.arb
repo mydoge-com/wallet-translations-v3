@@ -3764,5 +3764,5 @@
   "connectXSignInNote": "Подключение X не меняет способ входа. Продолжайте входить тем способом, с которым вы создали кошелек. Если войти через X, может открыться другой кошелек.",
   "nftsLoadFailed": "Не удалось загрузить ваши NFT",
   "supportedNftsInfo": "Какие NFT здесь показываются",
-  "supportedNftsDesc": "В разделе «Коллекции» показываются ваши NFT в сетях Ethereum, Base, BNB Chain, Arbitrum, Optimism, Polygon, Robinhood Chain и DogeOS.\n\nDoginals (инскрипции Dogecoin) и токены DRC-20 не поддерживаются в MyDoge v3. То, что они не показываются, не удаляет их с вашего адреса Dogecoin."
+  "supportedNftsDesc": "В разделе «Коллекции» показываются ваши NFT в сетях Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain и тестовой сети DogeOS Chikyu.\n\nDoginals (инскрипции Dogecoin) и токены DRC-20 не поддерживаются в MyDoge. То, что они не показываются, не удаляет их с вашего адреса Dogecoin."
 }

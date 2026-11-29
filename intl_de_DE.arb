@@ -1244,5 +1244,5 @@
   "connectXSignInNote": "Das Verbinden von X ändert nichts an deiner Anmeldung. Melde dich weiter mit der Methode an, mit der du dein Wallet eingerichtet hast. Wenn du dich stattdessen mit X anmeldest, kann sich ein anderes Wallet öffnen.",
   "nftsLoadFailed": "Deine NFTs konnten nicht geladen werden",
   "supportedNftsInfo": "Welche NFTs hier angezeigt werden",
-  "supportedNftsDesc": "Sammlungen zeigt deine NFTs auf Ethereum, Base, BNB Chain, Arbitrum, Optimism, Polygon, Robinhood Chain und DogeOS.\n\nDoginals (Dogecoin-Inscriptions) und DRC-20-Tokens werden in MyDoge v3 nicht unterstützt. Dass sie nicht angezeigt werden, entfernt sie nicht von deiner Dogecoin-Adresse."
+  "supportedNftsDesc": "Unter „Sammlungen“ siehst du deine NFTs auf Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain und dem DogeOS-Chikyu-Testnet.\n\nDoginals (Dogecoin-Inscriptions) und DRC-20-Tokens werden in MyDoge nicht unterstützt. Dass sie nicht angezeigt werden, entfernt sie nicht von deiner Dogecoin-Adresse."
 }
