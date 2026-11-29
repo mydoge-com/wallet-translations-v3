@@ -3046,5 +3046,6 @@
   "connectXFailed": "Nous n’avons pas pu connecter votre compte X. Veuillez relancer « Connecter X ».",
   "connectXTemporarilyUnavailable": "« Connecter X » est temporairement indisponible. Veuillez réessayer plus tard.",
   "connectXRejected": "X a refusé l’autorisation. Veuillez relancer « Connecter X ».",
-  "connectXProviderUnavailable": "X est temporairement indisponible. Veuillez relancer « Connecter X » plus tard."
+  "connectXProviderUnavailable": "X est temporairement indisponible. Veuillez relancer « Connecter X » plus tard.",
+  "signInDoesNotMatchSavedAccount": "Cette connexion ne correspond pas au compte de cet appareil, elle n’a donc pas été utilisée. Reconnectez-vous avec le même compte et la même méthode de connexion qu’auparavant. Si c’est déjà ce que vous avez fait, contactez le support."
 }

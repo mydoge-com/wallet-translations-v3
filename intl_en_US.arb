@@ -1388,5 +1388,9 @@
   "connectXProviderUnavailable": "X is temporarily unavailable. Please start Connect X again later.",
   "@connectXProviderUnavailable": {
     "description": "Connect X error when X itself was unavailable while linking (User Service answered 503). \"Connect X\" is the name of the feature in the side menu."
+  },
+  "signInDoesNotMatchSavedAccount": "This sign-in doesn't match the account on this device, so it wasn't used. Sign in again with the same account and sign-in method you used before. If you did, contact support.",
+  "@signInDoesNotMatchSavedAccount": {
+    "description": "Shown when the app asks the user to sign in again to keep using their wallet, and the sign-in doesn't match the account or sign-in method on this device. The sign-in is refused. Must not suggest another sign-in method: that could open a different, empty wallet. The last sentence is for people who did use the same account and method (for example, if the account changed on the server)."
   }
 }
