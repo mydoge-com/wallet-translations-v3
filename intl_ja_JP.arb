@@ -3031,5 +3031,8 @@
   "relativeYearsAgo": "{count, plural, other{{count}年前}}",
   "connectXSignInNote": "X を接続しても、ログイン方法は変わりません。ウォレットを作成したときのログイン方法を引き続きご利用ください。代わりに X でログインすると、別のウォレットが開くことがあります。",
   "walletResumeFailedTitle": "ウォレットを開けませんでした",
-  "walletResumeFailedMessage": "ログインは完了していますが、現在ウォレットを開けませんでした。しばらくしてから再試行するか、ログアウトして前回と同じ方法で再度ログインしてください。ログアウトしてもウォレットは削除されません。"
+  "walletResumeFailedMessage": "ログインは完了していますが、現在ウォレットを開けませんでした。しばらくしてから再試行するか、ログアウトして前回と同じ方法で再度ログインしてください。ログアウトしてもウォレットは削除されません。",
+  "nftsLoadFailed": "NFT を読み込めませんでした",
+  "supportedNftsInfo": "ここに表示される NFT",
+  "supportedNftsDesc": "Collections には、Ethereum、Base、BNB Chain、Arbitrum One、Optimism、Polygon、Robinhood Chain、DogeOS Chikyu テストネット上の NFT が表示されます。\n\nDoginals（Dogecoin インスクリプション）と DRC-20 トークンは MyDoge では対応していません。表示されなくても、Dogecoin アドレスから消えるわけではありません。"
 }

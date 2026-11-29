@@ -3031,5 +3031,8 @@
   "relativeYearsAgo": "{count, plural, one{il y a un an} other{il y a {count} ans}}",
   "connectXSignInNote": "Connecter X ne change pas votre façon de vous connecter. Continuez d’utiliser la méthode avec laquelle vous avez créé votre portefeuille. Vous connecter avec X à la place peut ouvrir un autre portefeuille.",
   "walletResumeFailedTitle": "Votre portefeuille ne s’est pas ouvert",
-  "walletResumeFailedMessage": "Vous êtes connecté, mais nous n’avons pas pu ouvrir votre portefeuille pour le moment. Réessayez dans un instant, ou déconnectez-vous et reconnectez-vous de la même façon qu’avant. Vous déconnecter ne supprime pas votre portefeuille."
+  "walletResumeFailedMessage": "Vous êtes connecté, mais nous n’avons pas pu ouvrir votre portefeuille pour le moment. Réessayez dans un instant, ou déconnectez-vous et reconnectez-vous de la même façon qu’avant. Vous déconnecter ne supprime pas votre portefeuille.",
+  "nftsLoadFailed": "Impossible de charger vos NFT",
+  "supportedNftsInfo": "Quels NFT s’affichent ici",
+  "supportedNftsDesc": "Dans Collections, vous voyez vos NFT sur Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain et le testnet Chikyu de DogeOS.\n\nLes Doginals (inscriptions Dogecoin) et les tokens DRC-20 ne sont pas pris en charge dans MyDoge. Le fait qu’ils ne s’affichent pas ne les retire pas de votre adresse Dogecoin."
 }

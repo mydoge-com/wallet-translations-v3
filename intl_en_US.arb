@@ -1294,5 +1294,17 @@
   "walletResumeFailedMessage": "You're signed in, but we couldn't open your wallet right now. Try again in a moment, or log out and sign in again the way you did before. Logging out doesn't delete your wallet.",
   "@walletResumeFailedMessage": {
     "description": "Body of the login sheet shown when sign-in succeeded but the wallet couldn't be opened because the wallet service is temporarily unavailable. Try again repeats opening the same wallet; Log out ends this sign-in. It points the user back to the sign-in method they used before, because signing in with a different method can open a different account and wallet. Logging out never deletes the wallet."
+  },
+  "nftsLoadFailed": "We couldn't load your NFTs",
+  "@nftsLoadFailed": {
+    "description": "Message on the wallet's Collections tab when the NFT list fails to load, shown above a Try again button. It can fail on a working connection when one chain's NFT service is down, so it doesn't tell the user to check their connection. Keep it short: it sits on one line above the button."
+  },
+  "supportedNftsInfo": "Which NFTs show here",
+  "@supportedNftsInfo": {
+    "description": "Screen-reader label of the info button next to the wallet's Collections tab, and the title of the bottom sheet it opens."
+  },
+  "supportedNftsDesc": "Collections shows your NFTs on Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain and the DogeOS Chikyu testnet.\n\nDoginals (Dogecoin inscriptions) and DRC-20 tokens aren't supported in MyDoge. Not showing them doesn't remove them from your Dogecoin address.",
+  "@supportedNftsDesc": {
+    "description": "Body of the bottom sheet opened by the info button next to the wallet's Collections tab; its title is supportedNftsInfo. Lists the networks Collections shows. Must not promise Doginals will be supported, and must not say they are safe or still on-chain: only that not showing them doesn't remove them."
   }
 }
