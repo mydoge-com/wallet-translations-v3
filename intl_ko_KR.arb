@@ -3762,6 +3762,8 @@
   "relativeMonthsAgo": "{count, plural, other{{count}개월 전}}",
   "relativeYearsAgo": "{count, plural, other{{count}년 전}}",
   "connectXSignInNote": "X를 연결해도 로그인 방법은 바뀌지 않습니다. 지갑을 설정할 때 사용한 로그인 방법을 계속 사용하세요. 대신 X로 로그인하면 다른 지갑이 열릴 수 있습니다.",
+  "walletResumeFailedTitle": "지갑을 열지 못했습니다",
+  "walletResumeFailedMessage": "로그인은 되었지만 지금은 지갑을 열 수 없습니다. 잠시 후 다시 시도하거나 로그아웃한 뒤 이전과 같은 방법으로 다시 로그인하세요. 로그아웃해도 지갑은 삭제되지 않습니다.",
   "nftsLoadFailed": "NFT를 불러올 수 없습니다",
   "supportedNftsInfo": "여기에 표시되는 NFT",
   "supportedNftsDesc": "컬렉션에는 Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain, DogeOS Chikyu 테스트넷의 NFT가 표시됩니다.\n\nDoginals(Dogecoin 인스크립션)와 DRC-20 토큰은 MyDoge에서 지원되지 않습니다. 표시되지 않아도 내 Dogecoin 주소에서 사라지지 않습니다."
