@@ -1259,5 +1259,5 @@
   "connectXTemporarilyUnavailable": "„X verbinden“ ist vorübergehend nicht verfügbar. Bitte versuche es später erneut.",
   "connectXRejected": "X hat die Autorisierung abgelehnt. Bitte starte „X verbinden“ erneut.",
   "connectXProviderUnavailable": "X ist vorübergehend nicht verfügbar. Bitte starte „X verbinden“ später erneut.",
-  "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. Wenn du auch eine Classic- oder v2-Wallet hast, werden ihre NFTs hier nicht angezeigt. Wechsle über das Dropdown über deinem Guthaben zu ihr, um sie zu sehen."
+  "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. NFTs einer Classic- oder v2-Wallet in den oben genannten Netzwerken werden nur angezeigt, wenn diese Wallet ausgewählt ist. Wechsle über das Dropdown über deinem Guthaben zu ihr oder importiere ihre Seed-Phrase, falls sie nicht aufgeführt ist."
 }

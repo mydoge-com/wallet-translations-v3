@@ -3779,5 +3779,5 @@
   "connectXTemporarilyUnavailable": "Conectar X está temporariamente indisponível. Tente novamente mais tarde.",
   "connectXRejected": "O X recusou a autorização. Inicie novamente Conectar X.",
   "connectXProviderUnavailable": "O X está temporariamente indisponível. Inicie novamente Conectar X mais tarde.",
-  "supportedNftsSocialWalletNote": "A sua Carteira DogeOS tem a sua própria frase de recuperação e endereços próprios. Se também tiver uma carteira Classic ou v2, os NFTs dela não aparecem aqui. Para os ver, mude para essa carteira no menu suspenso acima do seu saldo."
+  "supportedNftsSocialWalletNote": "A sua Carteira DogeOS tem a sua própria frase de recuperação e endereços próprios. Os NFT de uma carteira Classic ou v2 nas redes acima só aparecem quando essa carteira está selecionada. Mude para ela no menu suspenso acima do seu saldo ou importe a respetiva frase de recuperação se não estiver na lista."
 }

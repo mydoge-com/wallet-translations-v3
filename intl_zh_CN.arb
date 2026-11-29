@@ -3779,5 +3779,5 @@
   "connectXTemporarilyUnavailable": "连接 X 暂时不可用。请稍后再试。",
   "connectXRejected": "X 拒绝了授权。请重新开始连接 X。",
   "connectXProviderUnavailable": "X 暂时不可用。请稍后重新开始连接 X。",
-  "supportedNftsSocialWalletNote": "你的 DogeOS 钱包有自己的助记词和地址。如果你还有 Classic 或 v2 钱包，它的 NFT 不会显示在这里。要查看，请使用余额上方的下拉菜单切换到该钱包。"
+  "supportedNftsSocialWalletNote": "您的 DogeOS 钱包有自己的助记词和地址。Classic 或 v2 钱包在上述网络上的 NFT，只有选中该钱包时才会显示。请使用余额上方的下拉菜单切换到该钱包；如果列表中没有，请导入它的助记词。"
 }

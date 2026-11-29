@@ -3779,5 +3779,5 @@
   "connectXTemporarilyUnavailable": "Conectar X no está disponible temporalmente. Vuelve a intentarlo más tarde.",
   "connectXRejected": "X rechazó la autorización. Vuelve a empezar Conectar X.",
   "connectXProviderUnavailable": "X no está disponible temporalmente. Vuelve a empezar Conectar X más tarde.",
-  "supportedNftsSocialWalletNote": "Tu Billetera DogeOS tiene su propia frase semilla y sus propias direcciones. Si también tienes una billetera Classic o v2, sus NFT no se muestran aquí. Cámbiate a ella con el menú desplegable encima de tu saldo para verlos."
+  "supportedNftsSocialWalletNote": "Tu Billetera DogeOS tiene su propia frase semilla y sus propias direcciones. Los NFT de una billetera Classic o v2 en las redes indicadas arriba solo se muestran cuando esa billetera está seleccionada. Cámbiate a ella con el menú desplegable encima de tu saldo o importa su frase semilla si no aparece en la lista."
 }
