@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "로그인 완료하기",
   "signInSwitchUse": "{method} 사용",
   "signInMethodEmail": "이메일",
-  "signInLastUsed": "최근 사용"
+  "signInLastUsed": "최근 사용",
+  "signInDoesNotMatchSavedAccount": "이 로그인은 이 기기의 계정과 일치하지 않아 사용되지 않았습니다. 이전과 같은 계정과 방법으로 다시 로그인하세요."
 }

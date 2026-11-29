@@ -3042,5 +3042,6 @@
   "signInSwitchFinishUnknown": "ログインを完了する",
   "signInSwitchUse": "{method} を使う",
   "signInMethodEmail": "メール",
-  "signInLastUsed": "前回使用"
+  "signInLastUsed": "前回使用",
+  "signInDoesNotMatchSavedAccount": "このログインはこのデバイスのアカウントと一致しないため、使用されませんでした。前回と同じアカウントと方法でもう一度ログインしてください。"
 }

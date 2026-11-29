@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Завершити вхід",
   "signInSwitchUse": "Увійти через «{method}»",
   "signInMethodEmail": "електронна пошта",
-  "signInLastUsed": "Останній вхід"
+  "signInLastUsed": "Останній вхід",
+  "signInDoesNotMatchSavedAccount": "Цей вхід не збігається з обліковим записом на цьому пристрої, тому його не використано. Увійдіть знову з тим самим обліковим записом і тим самим способом, що й раніше."
 }

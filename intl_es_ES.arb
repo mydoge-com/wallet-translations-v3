@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Terminar de iniciar sesión",
   "signInSwitchUse": "Usar {method}",
   "signInMethodEmail": "correo electrónico",
-  "signInLastUsed": "Último usado"
+  "signInLastUsed": "Último usado",
+  "signInDoesNotMatchSavedAccount": "Este inicio de sesión no coincide con la cuenta de este dispositivo, así que no se ha usado. Vuelve a iniciar sesión con la misma cuenta y el mismo método que usaste antes."
 }
