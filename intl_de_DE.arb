@@ -1246,5 +1246,11 @@
   "walletResumeFailedMessage": "Du bist angemeldet, aber wir konnten dein Wallet gerade nicht öffnen. Versuche es gleich noch einmal oder logge dich aus und melde dich wieder so an wie zuvor. Durch das Ausloggen wird dein Wallet nicht gelöscht.",
   "nftsLoadFailed": "Deine NFTs konnten nicht geladen werden",
   "supportedNftsInfo": "Welche NFTs hier angezeigt werden",
-  "supportedNftsDesc": "Unter „Sammlungen“ siehst du deine NFTs auf Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain und dem DogeOS-Chikyu-Testnet.\n\nDoginals (Dogecoin-Inscriptions) und DRC-20-Tokens werden in MyDoge nicht unterstützt. Dass sie nicht angezeigt werden, entfernt sie nicht von deiner Dogecoin-Adresse."
+  "supportedNftsDesc": "Unter „Sammlungen“ siehst du deine NFTs auf Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain und dem DogeOS-Chikyu-Testnet.\n\nDoginals (Dogecoin-Inscriptions) und DRC-20-Tokens werden in MyDoge nicht unterstützt. Dass sie nicht angezeigt werden, entfernt sie nicht von deiner Dogecoin-Adresse.",
+  "signInSwitchTitle": "Zu {method} wechseln?",
+  "signInSwitchMessage": "Du bist gerade dabei, dich mit {pending} anzumelden. Wenn du wechselst, wird diese Anmeldung abgebrochen, und eine Anmeldung mit {method} kann ein anderes Wallet öffnen.",
+  "signInSwitchMessageUnknown": "Du bist gerade dabei, dich anzumelden. Wenn du wechselst, wird diese Anmeldung abgebrochen, und eine Anmeldung mit {method} kann ein anderes Wallet öffnen.",
+  "signInSwitchFinish": "Mit {pending} abschließen",
+  "signInSwitchFinishUnknown": "Anmeldung abschließen",
+  "signInSwitchUse": "{method} verwenden"
 }

@@ -1306,5 +1306,63 @@
   "supportedNftsDesc": "Collections shows your NFTs on Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain and the DogeOS Chikyu testnet.\n\nDoginals (Dogecoin inscriptions) and DRC-20 tokens aren't supported in MyDoge. Not showing them doesn't remove them from your Dogecoin address.",
   "@supportedNftsDesc": {
     "description": "Body of the bottom sheet opened by the info button next to the wallet's Collections tab; its title is supportedNftsInfo. Lists the networks Collections shows. Must not promise Doginals will be supported, and must not say they are safe or still on-chain: only that not showing them doesn't remove them."
+  },
+  "signInSwitchTitle": "Switch to {method}?",
+  "@signInSwitchTitle": {
+    "description": "Title of the sheet shown when a sign-in is waiting on its wallet verification step and the user taps a different sign-in method. {method} is the method they tapped: X, Google, Apple, or the translated word for Email.",
+    "placeholders": {
+      "method": {
+        "type": "String",
+        "example": "Google"
+      }
+    }
+  },
+  "signInSwitchMessage": "You're partway through signing in with {pending}. Switching cancels that sign-in, and signing in with {method} may open a different wallet.",
+  "@signInSwitchMessage": {
+    "description": "Body of that sheet. {pending} is the method of the unfinished sign-in, {method} the one the user tapped (X, Google, Apple or the translated Email). Switching cancels the unfinished sign-in. It must warn that another method can open a different account and wallet, but not say it will.",
+    "placeholders": {
+      "pending": {
+        "type": "String",
+        "example": "X"
+      },
+      "method": {
+        "type": "String",
+        "example": "Google"
+      }
+    }
+  },
+  "signInSwitchMessageUnknown": "You're partway through signing in. Switching cancels that sign-in, and signing in with {method} may open a different wallet.",
+  "@signInSwitchMessageUnknown": {
+    "description": "Body of that sheet when the method of the unfinished sign-in isn't known. {method} is the method the user tapped.",
+    "placeholders": {
+      "method": {
+        "type": "String",
+        "example": "Google"
+      }
+    }
+  },
+  "signInSwitchFinish": "Finish with {pending}",
+  "@signInSwitchFinish": {
+    "description": "Button on that sheet that returns to the unfinished sign-in's verification step. {pending} is its method (X, Google, Apple or the translated Email). Keep it short: it shares a row with another button.",
+    "placeholders": {
+      "pending": {
+        "type": "String",
+        "example": "X"
+      }
+    }
+  },
+  "signInSwitchFinishUnknown": "Finish signing in",
+  "@signInSwitchFinishUnknown": {
+    "description": "Button on that sheet that returns to the unfinished sign-in's verification step, when its method isn't known. Keep it short: it shares a row with another button."
+  },
+  "signInSwitchUse": "Use {method}",
+  "@signInSwitchUse": {
+    "description": "Button on that sheet that cancels the unfinished sign-in and starts signing in with {method}, the method the user tapped. Keep it short: it shares a row with another button.",
+    "placeholders": {
+      "method": {
+        "type": "String",
+        "example": "Google"
+      }
+    }
   }
 }

@@ -3034,5 +3034,11 @@
   "walletResumeFailedMessage": "Vous êtes connecté, mais nous n’avons pas pu ouvrir votre portefeuille pour le moment. Réessayez dans un instant, ou déconnectez-vous et reconnectez-vous de la même façon qu’avant. Vous déconnecter ne supprime pas votre portefeuille.",
   "nftsLoadFailed": "Impossible de charger vos NFT",
   "supportedNftsInfo": "Quels NFT s’affichent ici",
-  "supportedNftsDesc": "Dans Collections, vous voyez vos NFT sur Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain et le testnet Chikyu de DogeOS.\n\nLes Doginals (inscriptions Dogecoin) et les tokens DRC-20 ne sont pas pris en charge dans MyDoge. Le fait qu’ils ne s’affichent pas ne les retire pas de votre adresse Dogecoin."
+  "supportedNftsDesc": "Dans Collections, vous voyez vos NFT sur Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain et le testnet Chikyu de DogeOS.\n\nLes Doginals (inscriptions Dogecoin) et les tokens DRC-20 ne sont pas pris en charge dans MyDoge. Le fait qu’ils ne s’affichent pas ne les retire pas de votre adresse Dogecoin.",
+  "signInSwitchTitle": "Passer à {method} ?",
+  "signInSwitchMessage": "Votre connexion avec {pending} n’est pas terminée. Si vous changez, elle sera annulée, et vous connecter avec {method} peut ouvrir un autre portefeuille.",
+  "signInSwitchMessageUnknown": "Votre connexion n’est pas terminée. Si vous changez, elle sera annulée, et vous connecter avec {method} peut ouvrir un autre portefeuille.",
+  "signInSwitchFinish": "Terminer avec {pending}",
+  "signInSwitchFinishUnknown": "Terminer la connexion",
+  "signInSwitchUse": "Utiliser {method}"
 }

@@ -3766,5 +3766,11 @@
   "walletResumeFailedMessage": "Has iniciado sesión, pero ahora mismo no pudimos abrir tu billetera. Inténtalo de nuevo en un momento o cierra sesión y vuelve a iniciarla como lo hiciste antes. Cerrar sesión no elimina tu billetera.",
   "nftsLoadFailed": "No hemos podido cargar tus NFT",
   "supportedNftsInfo": "Qué NFT se muestran aquí",
-  "supportedNftsDesc": "En Colecciones verás tus NFT en Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain y la testnet Chikyu de DogeOS.\n\nLos Doginals (inscripciones de Dogecoin) y los tokens DRC-20 no son compatibles con MyDoge. Que no se muestren no los elimina de tu dirección de Dogecoin."
+  "supportedNftsDesc": "En Colecciones verás tus NFT en Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain y la testnet Chikyu de DogeOS.\n\nLos Doginals (inscripciones de Dogecoin) y los tokens DRC-20 no son compatibles con MyDoge. Que no se muestren no los elimina de tu dirección de Dogecoin.",
+  "signInSwitchTitle": "¿Cambiar a {method}?",
+  "signInSwitchMessage": "Estás iniciando sesión con {pending} y aún no has terminado. Si cambias, se cancelará ese inicio de sesión, e iniciar sesión con {method} podría abrir otra billetera.",
+  "signInSwitchMessageUnknown": "Estás iniciando sesión y aún no has terminado. Si cambias, se cancelará ese inicio de sesión, e iniciar sesión con {method} podría abrir otra billetera.",
+  "signInSwitchFinish": "Terminar con {pending}",
+  "signInSwitchFinishUnknown": "Terminar de iniciar sesión",
+  "signInSwitchUse": "Usar {method}"
 }

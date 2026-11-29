@@ -3766,5 +3766,11 @@
   "walletResumeFailedMessage": "您已登录，但我们暂时无法打开您的钱包。请稍后重试，或退出登录后用之前的方式重新登录。退出登录不会删除您的钱包。",
   "nftsLoadFailed": "无法加载您的 NFT",
   "supportedNftsInfo": "此处显示哪些 NFT",
-  "supportedNftsDesc": "在“收藏”中，您可以看到您在 Ethereum、Base、BNB Chain、Arbitrum One、Optimism、Polygon、Robinhood Chain 和 DogeOS Chikyu 测试网上的 NFT。\n\nMyDoge 不支持 Doginals（Dogecoin 铭文）和 DRC-20 代币。不显示并不会将它们从您的 Dogecoin 地址中移除。"
+  "supportedNftsDesc": "在“收藏”中，您可以看到您在 Ethereum、Base、BNB Chain、Arbitrum One、Optimism、Polygon、Robinhood Chain 和 DogeOS Chikyu 测试网上的 NFT。\n\nMyDoge 不支持 Doginals（Dogecoin 铭文）和 DRC-20 代币。不显示并不会将它们从您的 Dogecoin 地址中移除。",
+  "signInSwitchTitle": "切换到 {method}？",
+  "signInSwitchMessage": "您使用 {pending} 的登录尚未完成。切换后，该登录将被取消，且使用 {method} 登录可能会打开另一个钱包。",
+  "signInSwitchMessageUnknown": "您的登录尚未完成。切换后，该登录将被取消，且使用 {method} 登录可能会打开另一个钱包。",
+  "signInSwitchFinish": "使用 {pending} 完成",
+  "signInSwitchFinishUnknown": "完成登录",
+  "signInSwitchUse": "使用 {method}"
 }
