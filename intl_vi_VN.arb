@@ -3778,5 +3778,6 @@
   "connectXFailed": "Không thể kết nối tài khoản X của bạn. Vui lòng bắt đầu lại Kết nối X.",
   "connectXTemporarilyUnavailable": "Kết nối X tạm thời không khả dụng. Vui lòng thử lại sau.",
   "connectXRejected": "X đã từ chối ủy quyền. Vui lòng bắt đầu lại Kết nối X.",
-  "connectXProviderUnavailable": "X tạm thời không khả dụng. Vui lòng bắt đầu lại Kết nối X sau."
+  "connectXProviderUnavailable": "X tạm thời không khả dụng. Vui lòng bắt đầu lại Kết nối X sau.",
+  "connectXNotConnectedYet": "Chưa kết nối"
 }
