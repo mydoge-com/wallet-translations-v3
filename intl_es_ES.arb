@@ -3780,5 +3780,6 @@
   "connectXRejected": "X rechazó la autorización. Vuelve a empezar Conectar X.",
   "connectXProviderUnavailable": "X no está disponible temporalmente. Vuelve a empezar Conectar X más tarde.",
   "signInDoesNotMatchSavedAccount": "Este inicio de sesión no coincide con la cuenta de este dispositivo, así que no se ha usado. Vuelve a iniciar sesión con la misma cuenta y el mismo método de inicio de sesión que usaste antes. Si ya lo hiciste, contacta con soporte.",
-  "connectXNotConnectedYet": "Aún no conectado"
+  "connectXNotConnectedYet": "Aún no conectado",
+  "supportedNftsSocialWalletNote": "Tu Billetera DogeOS tiene su propia frase semilla y sus propias direcciones. Los NFT de una billetera Classic o v2 en las redes indicadas arriba solo se muestran cuando esa billetera está seleccionada. Cámbiate a ella con el menú desplegable encima de tu saldo o importa su frase semilla si no aparece en la lista."
 }

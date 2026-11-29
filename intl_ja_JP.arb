@@ -3048,5 +3048,6 @@
   "connectXRejected": "X で認証が拒否されました。「X を接続」を最初からやり直してください。",
   "connectXProviderUnavailable": "X は一時的に利用できません。しばらくしてから「X を接続」をやり直してください。",
   "signInDoesNotMatchSavedAccount": "このログインはこのデバイスのアカウントと一致しないため、使用されませんでした。前回と同じアカウントとログイン方法でもう一度ログインしてください。同じアカウントとログイン方法でログインしてもうまくいかない場合は、サポートにお問い合わせください。",
-  "connectXNotConnectedYet": "未接続"
+  "connectXNotConnectedYet": "未接続",
+  "supportedNftsSocialWalletNote": "DogeOS ウォレットには独自のシード フレーズとアドレスがあります。Classic や v2 のウォレットが上記のネットワークで保有する NFT は、そのウォレットを選択している間だけ表示されます。残高の上にあるドロップダウンで切り替えるか、一覧にない場合はそのシード フレーズをインポートしてください。"
 }

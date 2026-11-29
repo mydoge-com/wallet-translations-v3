@@ -1260,5 +1260,6 @@
   "connectXRejected": "X hat die Autorisierung abgelehnt. Bitte starte „X verbinden“ erneut.",
   "connectXProviderUnavailable": "X ist vorübergehend nicht verfügbar. Bitte starte „X verbinden“ später erneut.",
   "signInDoesNotMatchSavedAccount": "Diese Anmeldung passt nicht zum Konto auf diesem Gerät und wurde daher nicht verwendet. Melde dich erneut mit demselben Konto und derselben Anmeldemethode wie zuvor an. Wenn du das getan hast, wende dich an den Support.",
-  "connectXNotConnectedYet": "Noch nicht verbunden"
+  "connectXNotConnectedYet": "Noch nicht verbunden",
+  "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. NFTs einer Classic- oder v2-Wallet in den oben genannten Netzwerken werden nur angezeigt, wenn diese Wallet ausgewählt ist. Wechsle über das Dropdown über deinem Guthaben zu ihr oder importiere ihre Seed-Phrase, falls sie nicht aufgeführt ist."
 }
