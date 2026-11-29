@@ -1373,6 +1373,22 @@
   "@signInLastUsed": {
     "description": "Small badge on the main sign-in button of the login page when that button is the method the user signed in with last on this device. Keep it very short: it sits on the button's top edge."
   },
+  "connectXFailed": "We couldn't connect your X account. Please start Connect X again.",
+  "@connectXFailed": {
+    "description": "Connect X error when the X link wasn't made and a fresh attempt can work, for example X sent back an error or the link wasn't saved. Connect X links X for tips and the feed; it is not sign-in. \"Connect X\" is the name of the feature in the side menu."
+  },
+  "connectXTemporarilyUnavailable": "Connect X is temporarily unavailable. Please try again later.",
+  "@connectXTemporarilyUnavailable": {
+    "description": "Connect X error when MyDoge's own service is temporarily down or busy (a server error or too many requests). It must not say the link failed for certain: it may have been saved. \"Connect X\" is the name of the feature in the side menu."
+  },
+  "connectXRejected": "X authorization was rejected. Please start Connect X again.",
+  "@connectXRejected": {
+    "description": "Connect X error when X refused the authorization (User Service answered 400 to the link request). Only a new Connect X attempt can work. \"Connect X\" is the name of the feature in the side menu."
+  },
+  "connectXProviderUnavailable": "X is temporarily unavailable. Please start Connect X again later.",
+  "@connectXProviderUnavailable": {
+    "description": "Connect X error when X itself was unavailable while linking (User Service answered 503). \"Connect X\" is the name of the feature in the side menu."
+  },
   "supportedNftsSocialWalletNote": "Your Social Wallet has its own seed phrase and addresses. If you also have a Classic or v2 wallet, its NFTs aren't shown here. Switch to it with the dropdown above your balance to see them.",
   "@supportedNftsSocialWalletNote": {
     "description": "Added after supportedNftsDesc in the same bottom sheet, only while the Social Wallet is selected. The Social Wallet has its own seed phrase, so its addresses differ from any Classic (seed-phrase) or MyDoge v2 wallet, and v2 migration moves only DOGE into it. Use the same name for the Social Wallet as the socialWallet string. Keep 'Classic' and 'v2' as they are. Must not say the user has another wallet: only that if they do, its NFTs show when they switch to it."

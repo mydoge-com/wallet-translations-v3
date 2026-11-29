@@ -3043,5 +3043,9 @@
   "signInSwitchUse": "Utiliser {method}",
   "signInMethodEmail": "e-mail",
   "signInLastUsed": "Utilisée en dernier",
+  "connectXFailed": "Nous n’avons pas pu connecter votre compte X. Veuillez relancer « Connecter X ».",
+  "connectXTemporarilyUnavailable": "« Connecter X » est temporairement indisponible. Veuillez réessayer plus tard.",
+  "connectXRejected": "X a refusé l’autorisation. Veuillez relancer « Connecter X ».",
+  "connectXProviderUnavailable": "X est temporairement indisponible. Veuillez relancer « Connecter X » plus tard.",
   "supportedNftsSocialWalletNote": "Votre Portefeuille DogeOS a sa propre phrase de récupération et ses propres adresses. Si vous avez aussi un wallet Classic ou v2, ses NFT ne s’affichent pas ici. Sélectionnez-le avec le menu déroulant au-dessus de votre solde pour les voir."
 }
