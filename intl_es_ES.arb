@@ -3775,5 +3775,9 @@
   "signInSwitchUse": "Usar {method}",
   "signInMethodEmail": "correo electrónico",
   "signInLastUsed": "Último usado",
+  "connectXFailed": "No pudimos conectar tu cuenta de X. Vuelve a empezar Conectar X.",
+  "connectXTemporarilyUnavailable": "Conectar X no está disponible temporalmente. Vuelve a intentarlo más tarde.",
+  "connectXRejected": "X rechazó la autorización. Vuelve a empezar Conectar X.",
+  "connectXProviderUnavailable": "X no está disponible temporalmente. Vuelve a empezar Conectar X más tarde.",
   "signInDoesNotMatchSavedAccount": "Este inicio de sesión no coincide con la cuenta de este dispositivo, así que no se ha usado. Vuelve a iniciar sesión con la misma cuenta y el mismo método de inicio de sesión que usaste antes. Si ya lo hiciste, contacta con soporte."
 }
