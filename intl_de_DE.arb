@@ -1255,5 +1255,5 @@
   "signInSwitchUse": "{method} verwenden",
   "signInMethodEmail": "E-Mail",
   "signInLastUsed": "Zuletzt verwendet",
-  "signInDoesNotMatchSavedAccount": "Diese Anmeldung passt nicht zum Konto auf diesem Gerät und wurde daher nicht verwendet. Melde dich erneut mit demselben Konto und derselben Methode wie zuvor an."
+  "signInDoesNotMatchSavedAccount": "Diese Anmeldung passt nicht zum Konto auf diesem Gerät und wurde daher nicht verwendet. Melde dich erneut mit demselben Konto und derselben Anmeldemethode wie zuvor an. Wenn du das getan hast, wende dich an den Support."
 }

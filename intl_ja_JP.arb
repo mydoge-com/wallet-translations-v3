@@ -3043,5 +3043,5 @@
   "signInSwitchUse": "{method} を使う",
   "signInMethodEmail": "メール",
   "signInLastUsed": "前回使用",
-  "signInDoesNotMatchSavedAccount": "このログインはこのデバイスのアカウントと一致しないため、使用されませんでした。前回と同じアカウントと方法でもう一度ログインしてください。"
+  "signInDoesNotMatchSavedAccount": "このログインはこのデバイスのアカウントと一致しないため、使用されませんでした。前回と同じアカウントとログイン方法でもう一度ログインしてください。同じ方法でログインしてもうまくいかない場合は、サポートにお問い合わせください。"
 }

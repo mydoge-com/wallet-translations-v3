@@ -3775,5 +3775,5 @@
   "signInSwitchUse": "Dùng {method}",
   "signInMethodEmail": "email",
   "signInLastUsed": "Dùng lần trước",
-  "signInDoesNotMatchSavedAccount": "Lần đăng nhập này không khớp với tài khoản trên thiết bị này nên không được sử dụng. Hãy đăng nhập lại bằng cùng tài khoản và phương thức bạn đã dùng trước đó."
+  "signInDoesNotMatchSavedAccount": "Lần đăng nhập này không khớp với tài khoản trên thiết bị này nên không được sử dụng. Hãy đăng nhập lại bằng cùng tài khoản và phương thức đăng nhập bạn đã dùng trước đó. Nếu bạn đã làm vậy, hãy liên hệ hỗ trợ."
 }

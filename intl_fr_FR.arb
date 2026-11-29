@@ -3043,5 +3043,5 @@
   "signInSwitchUse": "Utiliser {method}",
   "signInMethodEmail": "e-mail",
   "signInLastUsed": "Utilisée en dernier",
-  "signInDoesNotMatchSavedAccount": "Cette connexion ne correspond pas au compte de cet appareil, elle n’a donc pas été utilisée. Reconnectez-vous avec le même compte et la même méthode qu’auparavant."
+  "signInDoesNotMatchSavedAccount": "Cette connexion ne correspond pas au compte de cet appareil, elle n’a donc pas été utilisée. Reconnectez-vous avec le même compte et la même méthode de connexion qu’auparavant. Si c’est déjà ce que vous avez fait, contactez le support."
 }
