@@ -3040,5 +3040,6 @@
   "signInSwitchMessageUnknown": "ログインがまだ完了していません。切り替えるとこのログインはキャンセルされ、{method} でログインすると別のウォレットが開くことがあります。",
   "signInSwitchFinish": "{pending} で完了する",
   "signInSwitchFinishUnknown": "ログインを完了する",
-  "signInSwitchUse": "{method} を使う"
+  "signInSwitchUse": "{method} を使う",
+  "signInMethodEmail": "メール"
 }

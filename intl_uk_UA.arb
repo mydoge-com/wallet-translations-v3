@@ -3772,5 +3772,6 @@
   "signInSwitchMessageUnknown": "Ви ще не завершили вхід. Якщо змінити спосіб, цей вхід буде скасовано, а вхід через «{method}» може відкрити інший гаманець.",
   "signInSwitchFinish": "Завершити через «{pending}»",
   "signInSwitchFinishUnknown": "Завершити вхід",
-  "signInSwitchUse": "Увійти через «{method}»"
+  "signInSwitchUse": "Увійти через «{method}»",
+  "signInMethodEmail": "електронна пошта"
 }

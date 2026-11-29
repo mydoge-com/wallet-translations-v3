@@ -3772,5 +3772,6 @@
   "signInSwitchMessageUnknown": "Estás iniciando sesión y aún no has terminado. Si cambias, se cancelará ese inicio de sesión, e iniciar sesión con {method} podría abrir otra billetera.",
   "signInSwitchFinish": "Terminar con {pending}",
   "signInSwitchFinishUnknown": "Terminar de iniciar sesión",
-  "signInSwitchUse": "Usar {method}"
+  "signInSwitchUse": "Usar {method}",
+  "signInMethodEmail": "correo electrónico"
 }

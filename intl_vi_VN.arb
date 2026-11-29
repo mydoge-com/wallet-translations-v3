@@ -3772,5 +3772,6 @@
   "signInSwitchMessageUnknown": "Bạn chưa đăng nhập xong. Nếu chuyển, lần đăng nhập đó sẽ bị hủy, và đăng nhập bằng {method} có thể mở một ví khác.",
   "signInSwitchFinish": "Hoàn tất bằng {pending}",
   "signInSwitchFinishUnknown": "Hoàn tất đăng nhập",
-  "signInSwitchUse": "Dùng {method}"
+  "signInSwitchUse": "Dùng {method}",
+  "signInMethodEmail": "email"
 }

@@ -3772,5 +3772,6 @@
   "signInSwitchMessageUnknown": "Ainda não terminou de iniciar sessão. Se mudar, esse início de sessão é cancelado, e iniciar sessão com {method} pode abrir uma carteira diferente.",
   "signInSwitchFinish": "Terminar com {pending}",
   "signInSwitchFinishUnknown": "Terminar início de sessão",
-  "signInSwitchUse": "Usar {method}"
+  "signInSwitchUse": "Usar {method}",
+  "signInMethodEmail": "e-mail"
 }

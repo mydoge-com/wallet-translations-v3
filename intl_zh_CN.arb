@@ -3770,7 +3770,8 @@
   "signInSwitchTitle": "切换到 {method}？",
   "signInSwitchMessage": "您使用 {pending} 的登录尚未完成。切换后，该登录将被取消，且使用 {method} 登录可能会打开另一个钱包。",
   "signInSwitchMessageUnknown": "您的登录尚未完成。切换后，该登录将被取消，且使用 {method} 登录可能会打开另一个钱包。",
-  "signInSwitchFinish": "使用 {pending} 完成",
+  "signInSwitchFinish": "继续用 {pending} 登录",
   "signInSwitchFinishUnknown": "完成登录",
-  "signInSwitchUse": "使用 {method}"
+  "signInSwitchUse": "改用 {method}",
+  "signInMethodEmail": "电子邮件"
 }

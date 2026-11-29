@@ -1252,5 +1252,6 @@
   "signInSwitchMessageUnknown": "Du bist gerade dabei, dich anzumelden. Wenn du wechselst, wird diese Anmeldung abgebrochen, und eine Anmeldung mit {method} kann ein anderes Wallet öffnen.",
   "signInSwitchFinish": "Mit {pending} abschließen",
   "signInSwitchFinishUnknown": "Anmeldung abschließen",
-  "signInSwitchUse": "{method} verwenden"
+  "signInSwitchUse": "{method} verwenden",
+  "signInMethodEmail": "E-Mail"
 }

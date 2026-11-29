@@ -3768,9 +3768,10 @@
   "supportedNftsInfo": "Какие NFT здесь показываются",
   "supportedNftsDesc": "В разделе «Коллекции» показываются ваши NFT в сетях Ethereum, Base, BNB Chain, Arbitrum One, Optimism, Polygon, Robinhood Chain и тестовой сети DogeOS Chikyu.\n\nDoginals (инскрипции Dogecoin) и токены DRC-20 не поддерживаются в MyDoge. То, что они не показываются, не удаляет их с вашего адреса Dogecoin.",
   "signInSwitchTitle": "Сменить способ входа на «{method}»?",
-  "signInSwitchMessage": "Вы ещё не завершили вход через «{pending}». Если сменить способ, этот вход будет отменён, а вход через «{method}» может открыть другой кошелек.",
-  "signInSwitchMessageUnknown": "Вы ещё не завершили вход. Если сменить способ, этот вход будет отменён, а вход через «{method}» может открыть другой кошелек.",
+  "signInSwitchMessage": "Вы еще не завершили вход через «{pending}». Если сменить способ, этот вход будет отменен, а вход через «{method}» может открыть другой кошелек.",
+  "signInSwitchMessageUnknown": "Вы еще не завершили вход. Если сменить способ, этот вход будет отменен, а вход через «{method}» может открыть другой кошелек.",
   "signInSwitchFinish": "Завершить через «{pending}»",
   "signInSwitchFinishUnknown": "Завершить вход",
-  "signInSwitchUse": "Войти через «{method}»"
+  "signInSwitchUse": "Войти через «{method}»",
+  "signInMethodEmail": "электронная почта"
 }
