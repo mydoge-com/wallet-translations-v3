@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Завершить вход",
   "signInSwitchUse": "Войти через «{method}»",
   "signInMethodEmail": "электронная почта",
-  "signInLastUsed": "Последний вход"
+  "signInLastUsed": "Последний вход",
+  "supportedNftsSocialWalletNote": "У вашего социального кошелька своя сид-фраза и свои адреса. Если у вас есть ещё кошелёк Classic или v2, его NFT здесь не отображаются. Чтобы увидеть их, переключитесь на него в раскрывающемся списке над балансом."
 }

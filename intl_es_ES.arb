@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Terminar de iniciar sesión",
   "signInSwitchUse": "Usar {method}",
   "signInMethodEmail": "correo electrónico",
-  "signInLastUsed": "Último usado"
+  "signInLastUsed": "Último usado",
+  "supportedNftsSocialWalletNote": "Tu Billetera DogeOS tiene su propia frase semilla y sus propias direcciones. Si también tienes una billetera Classic o v2, sus NFT no se muestran aquí. Cámbiate a ella con el menú desplegable encima de tu saldo para verlos."
 }

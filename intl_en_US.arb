@@ -1372,5 +1372,9 @@
   "signInLastUsed": "Last used",
   "@signInLastUsed": {
     "description": "Small badge on the main sign-in button of the login page when that button is the method the user signed in with last on this device. Keep it very short: it sits on the button's top edge."
+  },
+  "supportedNftsSocialWalletNote": "Your Social Wallet has its own seed phrase and addresses. If you also have a Classic or v2 wallet, its NFTs aren't shown here. Switch to it with the dropdown above your balance to see them.",
+  "@supportedNftsSocialWalletNote": {
+    "description": "Added after supportedNftsDesc in the same bottom sheet, only while the Social Wallet is selected. The Social Wallet has its own seed phrase, so its addresses differ from any Classic (seed-phrase) or MyDoge v2 wallet, and v2 migration moves only DOGE into it. Use the same name for the Social Wallet as the socialWallet string. Keep 'Classic' and 'v2' as they are. Must not say the user has another wallet: only that if they do, its NFTs show when they switch to it."
   }
 }

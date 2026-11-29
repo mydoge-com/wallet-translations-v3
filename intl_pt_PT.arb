@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Terminar início de sessão",
   "signInSwitchUse": "Usar {method}",
   "signInMethodEmail": "e-mail",
-  "signInLastUsed": "Último utilizado"
+  "signInLastUsed": "Último utilizado",
+  "supportedNftsSocialWalletNote": "A sua Carteira DogeOS tem a sua própria frase de recuperação e endereços próprios. Se também tiver uma carteira Classic ou v2, os NFTs dela não aparecem aqui. Para os ver, mude para essa carteira no menu suspenso acima do seu saldo."
 }

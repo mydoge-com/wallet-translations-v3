@@ -3042,5 +3042,6 @@
   "signInSwitchFinishUnknown": "ログインを完了する",
   "signInSwitchUse": "{method} を使う",
   "signInMethodEmail": "メール",
-  "signInLastUsed": "前回使用"
+  "signInLastUsed": "前回使用",
+  "supportedNftsSocialWalletNote": "DogeOS ウォレットには独自のシード フレーズとアドレスがあります。Classic や v2 のウォレットもお持ちの場合、その NFT はここには表示されません。表示するには、残高の上にあるドロップダウンでそのウォレットに切り替えてください。"
 }

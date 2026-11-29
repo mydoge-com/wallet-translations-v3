@@ -3042,5 +3042,6 @@
   "signInSwitchFinishUnknown": "Terminer la connexion",
   "signInSwitchUse": "Utiliser {method}",
   "signInMethodEmail": "e-mail",
-  "signInLastUsed": "Utilisée en dernier"
+  "signInLastUsed": "Utilisée en dernier",
+  "supportedNftsSocialWalletNote": "Votre Portefeuille DogeOS a sa propre phrase de récupération et ses propres adresses. Si vous avez aussi un wallet Classic ou v2, ses NFT ne s’affichent pas ici. Sélectionnez-le avec le menu déroulant au-dessus de votre solde pour les voir."
 }

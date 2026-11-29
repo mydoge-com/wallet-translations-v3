@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Hoàn tất đăng nhập",
   "signInSwitchUse": "Dùng {method}",
   "signInMethodEmail": "email",
-  "signInLastUsed": "Dùng lần trước"
+  "signInLastUsed": "Dùng lần trước",
+  "supportedNftsSocialWalletNote": "Ví xã hội của bạn có cụm từ khôi phục và địa chỉ riêng. Nếu bạn còn có ví Classic hoặc v2, NFT của ví đó không hiển thị ở đây. Để xem, hãy chuyển sang ví đó bằng menu thả xuống phía trên số dư của bạn."
 }

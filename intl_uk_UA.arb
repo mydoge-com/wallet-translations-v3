@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "Завершити вхід",
   "signInSwitchUse": "Увійти через «{method}»",
   "signInMethodEmail": "електронна пошта",
-  "signInLastUsed": "Останній вхід"
+  "signInLastUsed": "Останній вхід",
+  "supportedNftsSocialWalletNote": "Ваш соціальний гаманець має власну seed-фразу й власні адреси. Якщо у вас є ще гаманець Classic або v2, його NFT тут не показано. Щоб побачити їх, перейдіть до нього через спадне меню над балансом."
 }

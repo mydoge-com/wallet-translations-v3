@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "完成登录",
   "signInSwitchUse": "改用 {method}",
   "signInMethodEmail": "电子邮件",
-  "signInLastUsed": "上次使用"
+  "signInLastUsed": "上次使用",
+  "supportedNftsSocialWalletNote": "你的 DogeOS 钱包有自己的助记词和地址。如果你还有 Classic 或 v2 钱包，它的 NFT 不会显示在这里。要查看，请使用余额上方的下拉菜单切换到该钱包。"
 }

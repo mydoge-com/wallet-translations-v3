@@ -1254,5 +1254,6 @@
   "signInSwitchFinishUnknown": "Anmeldung abschließen",
   "signInSwitchUse": "{method} verwenden",
   "signInMethodEmail": "E-Mail",
-  "signInLastUsed": "Zuletzt verwendet"
+  "signInLastUsed": "Zuletzt verwendet",
+  "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. Wenn du auch eine Classic- oder v2-Wallet hast, werden ihre NFTs hier nicht angezeigt. Wechsle über das Dropdown über deinem Guthaben zu ihr, um sie zu sehen."
 }

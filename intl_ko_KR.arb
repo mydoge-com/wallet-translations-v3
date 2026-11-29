@@ -3774,5 +3774,6 @@
   "signInSwitchFinishUnknown": "로그인 완료하기",
   "signInSwitchUse": "{method} 사용",
   "signInMethodEmail": "이메일",
-  "signInLastUsed": "최근 사용"
+  "signInLastUsed": "최근 사용",
+  "supportedNftsSocialWalletNote": "소셜 지갑에는 자체 시드 문구와 주소가 있습니다. Classic 또는 v2 지갑도 있다면 그 지갑의 NFT는 여기에 표시되지 않습니다. 확인하려면 잔액 위의 드롭다운에서 해당 지갑으로 전환하세요."
 }
