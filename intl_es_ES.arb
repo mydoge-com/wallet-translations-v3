@@ -3776,5 +3776,7 @@
   "signInMethodEmail": "correo electrónico",
   "signInLastUsed": "Último usado",
   "connectXFailed": "No pudimos conectar tu cuenta de X. Vuelve a empezar Conectar X.",
-  "connectXTemporarilyUnavailable": "Conectar X no está disponible temporalmente. Vuelve a intentarlo más tarde."
+  "connectXTemporarilyUnavailable": "Conectar X no está disponible temporalmente. Vuelve a intentarlo más tarde.",
+  "connectXRejected": "X rechazó la autorización. Vuelve a empezar Conectar X.",
+  "connectXProviderUnavailable": "X no está disponible temporalmente. Vuelve a empezar Conectar X más tarde."
 }

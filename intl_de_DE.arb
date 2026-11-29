@@ -1256,5 +1256,7 @@
   "signInMethodEmail": "E-Mail",
   "signInLastUsed": "Zuletzt verwendet",
   "connectXFailed": "Wir konnten dein X-Konto nicht verbinden. Bitte starte „X verbinden“ erneut.",
-  "connectXTemporarilyUnavailable": "„X verbinden“ ist vorübergehend nicht verfügbar. Bitte versuche es später erneut."
+  "connectXTemporarilyUnavailable": "„X verbinden“ ist vorübergehend nicht verfügbar. Bitte versuche es später erneut.",
+  "connectXRejected": "X hat die Autorisierung abgelehnt. Bitte starte „X verbinden“ erneut.",
+  "connectXProviderUnavailable": "X ist vorübergehend nicht verfügbar. Bitte starte „X verbinden“ später erneut."
 }

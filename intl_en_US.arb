@@ -1380,5 +1380,13 @@
   "connectXTemporarilyUnavailable": "Connect X is temporarily unavailable. Please try again later.",
   "@connectXTemporarilyUnavailable": {
     "description": "Connect X error when MyDoge's own service is temporarily down or busy (a server error or too many requests). It must not say the link failed for certain: it may have been saved. \"Connect X\" is the name of the feature in the side menu."
+  },
+  "connectXRejected": "X authorization was rejected. Please start Connect X again.",
+  "@connectXRejected": {
+    "description": "Connect X error when X refused the authorization (User Service answered 400 to the link request). Only a new Connect X attempt can work. \"Connect X\" is the name of the feature in the side menu."
+  },
+  "connectXProviderUnavailable": "X is temporarily unavailable. Please start Connect X again later.",
+  "@connectXProviderUnavailable": {
+    "description": "Connect X error when X itself was unavailable while linking (User Service answered 503). \"Connect X\" is the name of the feature in the side menu."
   }
 }

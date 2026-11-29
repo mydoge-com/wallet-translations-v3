@@ -3776,5 +3776,7 @@
   "signInMethodEmail": "электронная почта",
   "signInLastUsed": "Последний вход",
   "connectXFailed": "Не удалось подключить ваш аккаунт X. Начните подключение X заново.",
-  "connectXTemporarilyUnavailable": "Подключение X временно недоступно. Повторите попытку позже."
+  "connectXTemporarilyUnavailable": "Подключение X временно недоступно. Повторите попытку позже.",
+  "connectXRejected": "X отклонил авторизацию. Начните подключение X заново.",
+  "connectXProviderUnavailable": "X временно недоступен. Начните подключение X заново позже."
 }

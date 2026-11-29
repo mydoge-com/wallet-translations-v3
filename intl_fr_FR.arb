@@ -3044,5 +3044,7 @@
   "signInMethodEmail": "e-mail",
   "signInLastUsed": "Utilisée en dernier",
   "connectXFailed": "Nous n’avons pas pu connecter votre compte X. Veuillez relancer « Connecter X ».",
-  "connectXTemporarilyUnavailable": "« Connecter X » est temporairement indisponible. Veuillez réessayer plus tard."
+  "connectXTemporarilyUnavailable": "« Connecter X » est temporairement indisponible. Veuillez réessayer plus tard.",
+  "connectXRejected": "X a refusé l’autorisation. Veuillez relancer « Connecter X ».",
+  "connectXProviderUnavailable": "X est temporairement indisponible. Veuillez relancer « Connecter X » plus tard."
 }

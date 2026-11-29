@@ -3044,5 +3044,7 @@
   "signInMethodEmail": "メール",
   "signInLastUsed": "前回使用",
   "connectXFailed": "X アカウントを接続できませんでした。「X を接続」を最初からやり直してください。",
-  "connectXTemporarilyUnavailable": "「X を接続」は一時的に利用できません。しばらくしてからもう一度お試しください。"
+  "connectXTemporarilyUnavailable": "「X を接続」は一時的に利用できません。しばらくしてからもう一度お試しください。",
+  "connectXRejected": "X で認証が拒否されました。「X を接続」を最初からやり直してください。",
+  "connectXProviderUnavailable": "X は一時的に利用できません。しばらくしてから「X を接続」をやり直してください。"
 }
