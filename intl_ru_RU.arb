@@ -124,7 +124,7 @@
   "@setYourProfileDesc2": {
     "description": "Password must be 6-20 characters consisting of numbers, uppercase and lowercase letters, and special characters."
   },
-  "connectX": "Подключите X",
+  "connectX": "Подключить X",
   "@connectX": {
     "description": "Connect X"
   },
@@ -2948,7 +2948,7 @@
   "@depositTOKEN": {
     "description": "DEPOSIT TOKEN"
   },
-  "disconnectX": "Отключить Х",
+  "disconnectX": "Отключить X",
   "@disconnectX": {
     "description": "Disconnect X"
   },
@@ -3779,5 +3779,6 @@
   "connectXTemporarilyUnavailable": "Подключение X временно недоступно. Повторите попытку позже.",
   "connectXRejected": "X отклонил авторизацию. Начните подключение X заново.",
   "connectXProviderUnavailable": "X временно недоступен. Начните подключение X заново позже.",
-  "signInDoesNotMatchSavedAccount": "Этот вход не соответствует аккаунту на этом устройстве, поэтому он не был использован. Войдите снова в тот же аккаунт тем же способом входа, что и раньше. Если вы так и сделали, обратитесь в поддержку."
+  "signInDoesNotMatchSavedAccount": "Этот вход не соответствует аккаунту на этом устройстве, поэтому он не был использован. Войдите снова в тот же аккаунт тем же способом входа, что и раньше. Если вы так и сделали, обратитесь в поддержку.",
+  "connectXNotConnectedYet": "Ещё не подключено"
 }
