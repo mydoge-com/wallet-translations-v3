@@ -3042,5 +3042,9 @@
   "signInSwitchFinishUnknown": "Terminer la connexion",
   "signInSwitchUse": "Utiliser {method}",
   "signInMethodEmail": "e-mail",
-  "signInLastUsed": "Utilisée en dernier"
+  "signInLastUsed": "Utilisée en dernier",
+  "connectXFailed": "Nous n’avons pas pu connecter votre compte X. Veuillez relancer « Connecter X ».",
+  "connectXTemporarilyUnavailable": "« Connecter X » est temporairement indisponible. Veuillez réessayer plus tard.",
+  "connectXRejected": "X a refusé l’autorisation. Veuillez relancer « Connecter X ».",
+  "connectXProviderUnavailable": "X est temporairement indisponible. Veuillez relancer « Connecter X » plus tard."
 }

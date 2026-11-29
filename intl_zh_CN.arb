@@ -3774,5 +3774,9 @@
   "signInSwitchFinishUnknown": "完成登录",
   "signInSwitchUse": "改用 {method}",
   "signInMethodEmail": "电子邮件",
-  "signInLastUsed": "上次使用"
+  "signInLastUsed": "上次使用",
+  "connectXFailed": "无法连接你的 X 账号。请重新开始连接 X。",
+  "connectXTemporarilyUnavailable": "连接 X 暂时不可用。请稍后再试。",
+  "connectXRejected": "X 拒绝了授权。请重新开始连接 X。",
+  "connectXProviderUnavailable": "X 暂时不可用。请稍后重新开始连接 X。"
 }
