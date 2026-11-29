@@ -3774,5 +3774,7 @@
   "signInSwitchFinishUnknown": "Terminar início de sessão",
   "signInSwitchUse": "Usar {method}",
   "signInMethodEmail": "e-mail",
-  "signInLastUsed": "Último utilizado"
+  "signInLastUsed": "Último utilizado",
+  "connectXFailed": "Não foi possível conectar a sua conta X. Inicie novamente Conectar X.",
+  "connectXTemporarilyUnavailable": "Conectar X está temporariamente indisponível. Tente novamente mais tarde."
 }

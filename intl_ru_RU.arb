@@ -3774,5 +3774,7 @@
   "signInSwitchFinishUnknown": "Завершить вход",
   "signInSwitchUse": "Войти через «{method}»",
   "signInMethodEmail": "электронная почта",
-  "signInLastUsed": "Последний вход"
+  "signInLastUsed": "Последний вход",
+  "connectXFailed": "Не удалось подключить ваш аккаунт X. Начните подключение X заново.",
+  "connectXTemporarilyUnavailable": "Подключение X временно недоступно. Повторите попытку позже."
 }

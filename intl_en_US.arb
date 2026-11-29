@@ -1372,5 +1372,13 @@
   "signInLastUsed": "Last used",
   "@signInLastUsed": {
     "description": "Small badge on the main sign-in button of the login page when that button is the method the user signed in with last on this device. Keep it very short: it sits on the button's top edge."
+  },
+  "connectXFailed": "We couldn't connect your X account. Please start Connect X again.",
+  "@connectXFailed": {
+    "description": "Connect X error when the X link wasn't made and a fresh attempt can work, for example X sent back an error or the link wasn't saved. Connect X links X for tips and the feed; it is not sign-in. \"Connect X\" is the name of the feature in the side menu."
+  },
+  "connectXTemporarilyUnavailable": "Connect X is temporarily unavailable. Please try again later.",
+  "@connectXTemporarilyUnavailable": {
+    "description": "Connect X error when MyDoge's own service is temporarily down or busy (a server error or too many requests). It must not say the link failed for certain: it may have been saved. \"Connect X\" is the name of the feature in the side menu."
   }
 }

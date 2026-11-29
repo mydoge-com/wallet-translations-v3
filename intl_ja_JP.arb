@@ -3042,5 +3042,7 @@
   "signInSwitchFinishUnknown": "ログインを完了する",
   "signInSwitchUse": "{method} を使う",
   "signInMethodEmail": "メール",
-  "signInLastUsed": "前回使用"
+  "signInLastUsed": "前回使用",
+  "connectXFailed": "X アカウントを接続できませんでした。「X を接続」を最初からやり直してください。",
+  "connectXTemporarilyUnavailable": "「X を接続」は一時的に利用できません。しばらくしてからもう一度お試しください。"
 }

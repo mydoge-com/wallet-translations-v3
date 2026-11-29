@@ -3774,5 +3774,7 @@
   "signInSwitchFinishUnknown": "Hoàn tất đăng nhập",
   "signInSwitchUse": "Dùng {method}",
   "signInMethodEmail": "email",
-  "signInLastUsed": "Dùng lần trước"
+  "signInLastUsed": "Dùng lần trước",
+  "connectXFailed": "Không thể kết nối tài khoản X của bạn. Vui lòng bắt đầu lại Kết nối X.",
+  "connectXTemporarilyUnavailable": "Kết nối X tạm thời không khả dụng. Vui lòng thử lại sau."
 }
