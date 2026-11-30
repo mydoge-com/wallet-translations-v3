@@ -3781,5 +3781,8 @@
   "connectXProviderUnavailable": "X tạm thời không khả dụng. Vui lòng bắt đầu lại Kết nối X sau.",
   "signInDoesNotMatchSavedAccount": "Lần đăng nhập này không khớp với tài khoản trên thiết bị này nên không được sử dụng. Hãy đăng nhập lại bằng cùng tài khoản và phương thức đăng nhập bạn đã dùng trước đó. Nếu bạn đã làm vậy, hãy liên hệ hỗ trợ.",
   "connectXNotConnectedYet": "Chưa kết nối",
-  "supportedNftsSocialWalletNote": "Ví xã hội của bạn có cụm từ khôi phục và địa chỉ riêng. NFT của ví Classic hoặc v2 trên các mạng ở trên chỉ hiển thị khi ví đó được chọn. Hãy chuyển sang ví đó bằng menu thả xuống phía trên số dư, hoặc nhập cụm từ khôi phục của ví nếu ví không có trong danh sách."
+  "supportedNftsSocialWalletNote": "Ví xã hội của bạn có cụm từ khôi phục và địa chỉ riêng. NFT của ví Classic hoặc v2 trên các mạng ở trên chỉ hiển thị khi ví đó được chọn. Hãy chuyển sang ví đó bằng menu thả xuống phía trên số dư, hoặc nhập cụm từ khôi phục của ví nếu ví không có trong danh sách.",
+  "pinLockedTryAgainInSeconds": "{count, plural, other{Bạn đã nhập sai PIN quá nhiều lần. Hãy thử lại sau {count} giây.}}",
+  "pinLockedTryAgainInMinutes": "{count, plural, other{Bạn đã nhập sai PIN quá nhiều lần. Hãy thử lại sau {count} phút.}}",
+  "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN không đúng. Còn {count} lần thử trước khi PIN bị khóa.}}"
 }
