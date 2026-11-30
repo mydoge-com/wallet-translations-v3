@@ -1261,5 +1261,8 @@
   "connectXProviderUnavailable": "X ist vorübergehend nicht verfügbar. Bitte starte „X verbinden“ später erneut.",
   "signInDoesNotMatchSavedAccount": "Diese Anmeldung passt nicht zum Konto auf diesem Gerät und wurde daher nicht verwendet. Melde dich erneut mit demselben Konto und derselben Anmeldemethode wie zuvor an. Wenn du das getan hast, wende dich an den Support.",
   "connectXNotConnectedYet": "Noch nicht verbunden",
-  "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. NFTs einer Classic- oder v2-Wallet in den oben genannten Netzwerken werden nur angezeigt, wenn diese Wallet ausgewählt ist. Wechsle über das Dropdown über deinem Guthaben zu ihr oder importiere ihre Seed-Phrase, falls sie nicht aufgeführt ist."
+  "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. NFTs einer Classic- oder v2-Wallet in den oben genannten Netzwerken werden nur angezeigt, wenn diese Wallet ausgewählt ist. Wechsle über das Dropdown über deinem Guthaben zu ihr oder importiere ihre Seed-Phrase, falls sie nicht aufgeführt ist.",
+  "pinLockedTryAgainInSeconds": "{count, plural, one{Zu viele falsche PINs. Versuche es in {count} Sekunde erneut.} other{Zu viele falsche PINs. Versuche es in {count} Sekunden erneut.}}",
+  "pinLockedTryAgainInMinutes": "{count, plural, one{Zu viele falsche PINs. Versuche es in {count} Minute erneut.} other{Zu viele falsche PINs. Versuche es in {count} Minuten erneut.}}",
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{Falsche PIN. Noch {count} Versuch, bevor deine PIN gesperrt wird.} other{Falsche PIN. Noch {count} Versuche, bevor deine PIN gesperrt wird.}}"
 }

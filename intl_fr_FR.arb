@@ -3049,5 +3049,8 @@
   "connectXProviderUnavailable": "X est temporairement indisponible. Veuillez relancer « Connecter X » plus tard.",
   "signInDoesNotMatchSavedAccount": "Cette connexion ne correspond pas au compte de cet appareil, elle n’a donc pas été utilisée. Reconnectez-vous avec le même compte et la même méthode de connexion qu’auparavant. Si c’est déjà ce que vous avez fait, contactez le support.",
   "connectXNotConnectedYet": "Pas encore connecté",
-  "supportedNftsSocialWalletNote": "Votre Portefeuille DogeOS a sa propre phrase de départ et ses propres adresses. Les NFT d’un portefeuille Classic ou v2 sur les réseaux ci-dessus ne s’affichent que lorsque ce portefeuille est sélectionné. Sélectionnez-le avec le menu déroulant au-dessus de votre solde, ou importez sa phrase de départ s’il n’apparaît pas dans la liste."
+  "supportedNftsSocialWalletNote": "Votre Portefeuille DogeOS a sa propre phrase de départ et ses propres adresses. Les NFT d’un portefeuille Classic ou v2 sur les réseaux ci-dessus ne s’affichent que lorsque ce portefeuille est sélectionné. Sélectionnez-le avec le menu déroulant au-dessus de votre solde, ou importez sa phrase de départ s’il n’apparaît pas dans la liste.",
+  "pinLockedTryAgainInSeconds": "{count, plural, one{Trop de PIN incorrects. Réessayez dans {count} seconde.} other{Trop de PIN incorrects. Réessayez dans {count} secondes.}}",
+  "pinLockedTryAgainInMinutes": "{count, plural, one{Trop de PIN incorrects. Réessayez dans {count} minute.} other{Trop de PIN incorrects. Réessayez dans {count} minutes.}}",
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrect. Il vous reste {count} essai avant le blocage de votre PIN.} other{PIN incorrect. Il vous reste {count} essais avant le blocage de votre PIN.}}"
 }

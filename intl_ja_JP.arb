@@ -3049,5 +3049,8 @@
   "connectXProviderUnavailable": "X は一時的に利用できません。しばらくしてから「X を接続」をやり直してください。",
   "signInDoesNotMatchSavedAccount": "このログインはこのデバイスのアカウントと一致しないため、使用されませんでした。前回と同じアカウントとログイン方法でもう一度ログインしてください。同じアカウントとログイン方法でログインしてもうまくいかない場合は、サポートにお問い合わせください。",
   "connectXNotConnectedYet": "未接続",
-  "supportedNftsSocialWalletNote": "DogeOS ウォレットには独自のシード フレーズとアドレスがあります。Classic や v2 のウォレットが上記のネットワークで保有する NFT は、そのウォレットを選択している間だけ表示されます。残高の上にあるドロップダウンで切り替えるか、一覧にない場合はそのシード フレーズをインポートしてください。"
+  "supportedNftsSocialWalletNote": "DogeOS ウォレットには独自のシード フレーズとアドレスがあります。Classic や v2 のウォレットが上記のネットワークで保有する NFT は、そのウォレットを選択している間だけ表示されます。残高の上にあるドロップダウンで切り替えるか、一覧にない場合はそのシード フレーズをインポートしてください。",
+  "pinLockedTryAgainInSeconds": "{count, plural, other{PIN の入力ミスが多すぎます。{count}秒後にもう一度お試しください。}}",
+  "pinLockedTryAgainInMinutes": "{count, plural, other{PIN の入力ミスが多すぎます。{count}分後にもう一度お試しください。}}",
+  "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN が違います。あと{count}回間違えると PIN がロックされます。}}"
 }
