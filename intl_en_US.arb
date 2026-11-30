@@ -1400,5 +1400,9 @@
   "supportedNftsSocialWalletNote": "Your Social Wallet has its own seed phrase and addresses. A Classic or v2 wallet's NFTs on the networks above show only while that wallet is selected. Switch to it with the dropdown above your balance, or import its seed phrase if it isn't listed.",
   "@supportedNftsSocialWalletNote": {
     "description": "Added after supportedNftsDesc in the same bottom sheet, only while the Social Wallet is selected; 'the networks above' are the ones supportedNftsDesc lists. The Social Wallet has its own seed phrase, so its addresses differ from any Classic (seed-phrase) or MyDoge v2 wallet, and v2 migration moves only DOGE into it. Use the same name for the Social Wallet as the socialWallet string and the same term for seed phrase as viewSeedPhrase. Keep 'Classic' and 'v2' as they are. Must not say the user has another wallet, and must not promise that switching shows Doginals or DRC-20 tokens: only NFTs on the listed networks."
+  },
+  "migrateAssetsStillProcessing": "Your migration is still processing. Check Activity for its status.",
+  "@migrateAssetsStillProcessing": {
+    "description": "Shown after the v2-to-Social migration screen stops waiting (15 minutes) for the migration transfer to confirm. The transfer may still complete; the user can follow it in the Activity tab. Use the same word for Activity as the activity string and the same word for migration as migratingAssets."
   }
 }
