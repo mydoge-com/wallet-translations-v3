@@ -1264,10 +1264,10 @@
   "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. NFTs einer Classic- oder v2-Wallet in den oben genannten Netzwerken werden nur angezeigt, wenn diese Wallet ausgewählt ist. Wechsle über das Dropdown über deinem Guthaben zu ihr oder importiere ihre Seed-Phrase, falls sie nicht aufgeführt ist.",
   "migrateAssetsStillProcessing": "Deine Migration wird noch verarbeitet. Den Status findest du unter „Aktivität“.",
   "searchHint": "Coins, NFTs, dApps suchen",
-  "searchHintWithLink": "Coins, NFTs, dApps suchen oder Link einfügen",
+  "searchHintWithLink": "Suchen oder Link einfügen",
   "searchOpenSiteTitle": "{host} öffnen?",
   "searchUnlistedOffDesc": "Nicht gelistete dApps sind deaktiviert. Aktiviere sie, um Websites zu öffnen, die nicht in MyDoge gelistet sind.",
   "searchTurnOn": "Aktivieren",
-  "searchHttpsOnlyTitle": "http://-Links können nicht geöffnet werden",
-  "searchHttpsOnlyDesc": "MyDoge öffnet nur https://-Websites."
+  "searchHttpsOnlyTitle": "Links mit http:// lassen sich nicht öffnen",
+  "searchHttpsOnlyDesc": "Verwende einen Link mit https:// am Anfang."
 }

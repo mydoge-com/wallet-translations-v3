@@ -3784,7 +3784,7 @@
   "supportedNftsSocialWalletNote": "A sua Carteira DogeOS tem a sua própria frase de recuperação e endereços próprios. Os NFT de uma carteira Classic ou v2 nas redes acima só aparecem quando essa carteira está selecionada. Mude para ela no menu suspenso acima do seu saldo ou importe a respetiva frase de recuperação se não estiver na lista.",
   "migrateAssetsStillProcessing": "A sua migração ainda está a ser processada. Consulte o estado em Atividade.",
   "searchHint": "Pesquisar moedas, NFTs, dApps",
-  "searchHintWithLink": "Pesquisar moedas, NFTs, dApps ou colar um link",
+  "searchHintWithLink": "Pesquisar ou colar uma ligação",
   "searchOpenSiteTitle": "Abrir {host}?",
   "searchUnlistedOffDesc": "Os dApps não listados estão desativados. Ative-os para abrir sites que não estão listados no MyDoge.",
   "searchTurnOn": "Ativar",

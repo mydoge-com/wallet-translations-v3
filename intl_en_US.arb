@@ -1409,7 +1409,7 @@
   "@searchHint": {
     "description": "Placeholder in the home Search field. Use the same words for coins/NFTs/dApps as the other search strings."
   },
-  "searchHintWithLink": "Search coins, NFTs, dApps or paste a link",
+  "searchHintWithLink": "Search or paste a link",
   "@searchHintWithLink": {
     "description": "Placeholder in the home Search field when unlisted dApps are allowed: the field also opens a pasted website link."
   },

@@ -3052,7 +3052,7 @@
   "supportedNftsSocialWalletNote": "DogeOS ウォレットには独自のシード フレーズとアドレスがあります。Classic や v2 のウォレットが上記のネットワークで保有する NFT は、そのウォレットを選択している間だけ表示されます。残高の上にあるドロップダウンで切り替えるか、一覧にない場合はそのシード フレーズをインポートしてください。",
   "migrateAssetsStillProcessing": "移行はまだ処理中です。状況はアクティビティで確認できます。",
   "searchHint": "コイン、NFT、dApp を検索",
-  "searchHintWithLink": "コイン、NFT、dApp を検索、またはリンクを貼り付け",
+  "searchHintWithLink": "検索またはリンクを貼り付け",
   "searchOpenSiteTitle": "{host} を開きますか？",
   "searchUnlistedOffDesc": "未掲載の dApp はオフです。オンにすると、MyDoge に掲載されていないサイトを開けます。",
   "searchTurnOn": "オンにする",
