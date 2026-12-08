@@ -3782,5 +3782,12 @@
   "signInDoesNotMatchSavedAccount": "此次登录与本设备上的账户不一致，因此未被使用。请使用之前的同一账户和登录方式重新登录。如果您已这样做，请联系客服。",
   "connectXNotConnectedYet": "尚未连接",
   "supportedNftsSocialWalletNote": "您的 DogeOS 钱包有自己的助记词和地址。Classic 或 v2 钱包在上述网络上的 NFT，只有选中该钱包时才会显示。请使用余额上方的下拉菜单切换到该钱包；如果列表中没有，请导入它的助记词。",
-  "migrateAssetsStillProcessing": "迁移仍在处理中，请在“活动”中查看状态。"
+  "migrateAssetsStillProcessing": "迁移仍在处理中，请在“活动”中查看状态。",
+  "searchHint": "搜索代币、NFT、dApp",
+  "searchHintWithLink": "搜索代币、NFT、dApp 或粘贴链接",
+  "searchOpenSiteTitle": "打开 {host}？",
+  "searchUnlistedOffDesc": "未收录的 dApp 已关闭。开启后即可打开 MyDoge 未收录的网站。",
+  "searchTurnOn": "开启",
+  "searchHttpsOnlyTitle": "无法打开 http:// 链接",
+  "searchHttpsOnlyDesc": "MyDoge 只打开 https:// 网站。"
 }

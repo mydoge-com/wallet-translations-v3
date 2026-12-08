@@ -3782,5 +3782,12 @@
   "signInDoesNotMatchSavedAccount": "Este inicio de sesión no coincide con la cuenta de este dispositivo, así que no se ha usado. Vuelve a iniciar sesión con la misma cuenta y el mismo método de inicio de sesión que usaste antes. Si ya lo hiciste, contacta con soporte.",
   "connectXNotConnectedYet": "Aún no conectado",
   "supportedNftsSocialWalletNote": "Tu Billetera DogeOS tiene su propia frase semilla y sus propias direcciones. Los NFT de una billetera Classic o v2 en las redes indicadas arriba solo se muestran cuando esa billetera está seleccionada. Cámbiate a ella con el menú desplegable encima de tu saldo o importa su frase semilla si no aparece en la lista.",
-  "migrateAssetsStillProcessing": "Tu migración sigue procesándose. Consulta su estado en Actividad."
+  "migrateAssetsStillProcessing": "Tu migración sigue procesándose. Consulta su estado en Actividad.",
+  "searchHint": "Buscar monedas, NFT, dApps",
+  "searchHintWithLink": "Buscar monedas, NFT, dApps o pegar un enlace",
+  "searchOpenSiteTitle": "¿Abrir {host}?",
+  "searchUnlistedOffDesc": "Las dApps no listadas están desactivadas. Actívalas para abrir sitios que no están listados en MyDoge.",
+  "searchTurnOn": "Activar",
+  "searchHttpsOnlyTitle": "No se pueden abrir enlaces http://",
+  "searchHttpsOnlyDesc": "MyDoge solo abre sitios https://."
 }
