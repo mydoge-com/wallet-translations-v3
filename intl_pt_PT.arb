@@ -3789,5 +3789,7 @@
   "searchUnlistedOffDesc": "Os dApps não listados estão desativados. Ative-os para abrir sites que não estão listados no MyDoge.",
   "searchTurnOn": "Ativar",
   "searchHttpsOnlyTitle": "Não é possível abrir links http://",
-  "searchHttpsOnlyDesc": "O MyDoge só abre sites https://."
+  "searchHttpsOnlyDesc": "O MyDoge só abre sites https://.",
+  "searchLinkInvalidTitle": "Não é possível abrir este endereço",
+  "searchLinkInvalidDesc": "Verifique se é um endereço https:// público e tente novamente."
 }

@@ -3789,5 +3789,7 @@
   "searchUnlistedOffDesc": "未收录的 dApp 已关闭。开启后即可打开 MyDoge 未收录的网站。",
   "searchTurnOn": "开启",
   "searchHttpsOnlyTitle": "无法打开 http:// 链接",
-  "searchHttpsOnlyDesc": "MyDoge 只打开 https:// 网站。"
+  "searchHttpsOnlyDesc": "MyDoge 只打开 https:// 网站。",
+  "searchLinkInvalidTitle": "无法打开此地址",
+  "searchLinkInvalidDesc": "请确认这是公开的 https:// 地址，然后重试。"
 }

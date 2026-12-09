@@ -3789,5 +3789,7 @@
   "searchUnlistedOffDesc": "Các dApp không được liệt kê đang tắt. Hãy bật để mở các trang không được liệt kê trong MyDoge.",
   "searchTurnOn": "Bật",
   "searchHttpsOnlyTitle": "Không thể mở liên kết http://",
-  "searchHttpsOnlyDesc": "MyDoge chỉ mở các trang https://."
+  "searchHttpsOnlyDesc": "MyDoge chỉ mở các trang https://.",
+  "searchLinkInvalidTitle": "Không thể mở địa chỉ này",
+  "searchLinkInvalidDesc": "Hãy kiểm tra đây có phải là địa chỉ https:// công khai không rồi thử lại."
 }

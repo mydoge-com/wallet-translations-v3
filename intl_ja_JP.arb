@@ -3057,5 +3057,7 @@
   "searchUnlistedOffDesc": "未掲載の dApp はオフです。オンにすると、MyDoge に掲載されていないサイトを開けます。",
   "searchTurnOn": "オンにする",
   "searchHttpsOnlyTitle": "http:// のリンクは開けません",
-  "searchHttpsOnlyDesc": "MyDoge は https:// のサイトのみ開きます。"
+  "searchHttpsOnlyDesc": "MyDoge は https:// のサイトのみ開きます。",
+  "searchLinkInvalidTitle": "このアドレスは開けません",
+  "searchLinkInvalidDesc": "公開されている https:// のアドレスか確認して、もう一度お試しください。"
 }

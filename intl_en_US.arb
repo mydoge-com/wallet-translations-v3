@@ -1437,5 +1437,13 @@
   "searchHttpsOnlyDesc": "MyDoge only opens https:// sites.",
   "@searchHttpsOnlyDesc": {
     "description": "Text under searchHttpsOnlyTitle. Keep https:// untranslated."
+  },
+  "searchLinkInvalidTitle": "Can't open this address",
+  "@searchLinkInvalidTitle": {
+    "description": "Search result row title when the typed website address can't be opened (not a public site, a space, a malformed character, or too long)."
+  },
+  "searchLinkInvalidDesc": "Check that it's a public https:// address and try again.",
+  "@searchLinkInvalidDesc": {
+    "description": "Text under searchLinkInvalidTitle asking the user to check and correct the address. Keep https:// untranslated."
   }
 }

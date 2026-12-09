@@ -3789,5 +3789,7 @@
   "searchUnlistedOffDesc": "dApp не из каталога отключены. Включите их, чтобы открывать сайты, которых нет в каталоге MyDoge.",
   "searchTurnOn": "Включить",
   "searchHttpsOnlyTitle": "Нельзя открыть ссылки http://",
-  "searchHttpsOnlyDesc": "MyDoge открывает только сайты https://."
+  "searchHttpsOnlyDesc": "MyDoge открывает только сайты https://.",
+  "searchLinkInvalidTitle": "Нельзя открыть этот адрес",
+  "searchLinkInvalidDesc": "Проверьте, что это публичный адрес https://, и повторите попытку."
 }
