@@ -3062,5 +3062,6 @@
   "searchLinkInvalidDesc": "Vérifiez qu’il s’agit d’une adresse https:// publique, puis réessayez.",
   "walletConnectTopicInUse": "Ce lien de connexion entre en conflit avec une connexion que MyDoge a déjà. Obtenez un nouveau lien auprès de la dApp et réessayez.",
   "walletConnectBusy": "MyDoge répond encore à une autre demande de connexion. Terminez-la, puis rouvrez le nouveau lien.",
-  "walletConnectWakeFailed": "MyDoge n’a pas pu joindre WalletConnect pour charger la demande de la dApp. Vérifiez votre connexion et rouvrez le lien."
+  "walletConnectWakeFailed": "MyDoge n’a pas pu joindre WalletConnect pour charger la demande de la dApp. Vérifiez votre connexion et rouvrez le lien.",
+  "scanUnsupportedCode": "MyDoge ne peut pas ouvrir ce code QR."
 }

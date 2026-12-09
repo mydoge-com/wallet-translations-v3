@@ -3794,5 +3794,6 @@
   "searchLinkInvalidDesc": "공개 https:// 주소인지 확인한 후 다시 시도하세요.",
   "walletConnectTopicInUse": "이 연결 링크가 MyDoge에 이미 있는 연결과 충돌합니다. dApp에서 새 링크를 받아 다시 시도하세요.",
   "walletConnectBusy": "MyDoge가 아직 다른 연결 요청에 응답하는 중입니다. 해당 요청을 마친 후 새 링크를 다시 여세요.",
-  "walletConnectWakeFailed": "MyDoge가 WalletConnect에 연결하지 못해 dApp의 요청을 불러오지 못했습니다. 연결을 확인하고 링크를 다시 여세요."
+  "walletConnectWakeFailed": "MyDoge가 WalletConnect에 연결하지 못해 dApp의 요청을 불러오지 못했습니다. 연결을 확인하고 링크를 다시 여세요.",
+  "scanUnsupportedCode": "MyDoge에서 이 QR 코드를 열 수 없습니다."
 }
