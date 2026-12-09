@@ -3059,5 +3059,8 @@
   "searchHttpsOnlyTitle": "http:// のリンクは開けません",
   "searchHttpsOnlyDesc": "MyDoge は https:// のサイトのみ開きます。",
   "searchLinkInvalidTitle": "このアドレスは開けません",
-  "searchLinkInvalidDesc": "公開されている https:// のアドレスか確認して、もう一度お試しください。"
+  "searchLinkInvalidDesc": "公開されている https:// のアドレスか確認して、もう一度お試しください。",
+  "walletConnectTopicInUse": "この接続リンクは、MyDoge に既にある接続と競合しています。dApp から新しいリンクを取得して、もう一度お試しください。",
+  "walletConnectBusy": "MyDoge は別の接続リクエストに応答中です。それを完了してから、新しいリンクをもう一度開いてください。",
+  "walletConnectWakeFailed": "MyDoge は WalletConnect に接続できず、dApp のリクエストを読み込めませんでした。接続を確認して、リンクをもう一度開いてください。"
 }

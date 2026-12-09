@@ -1445,5 +1445,17 @@
   "searchLinkInvalidDesc": "Check that it's a public https:// address and try again.",
   "@searchLinkInvalidDesc": {
     "description": "Text under searchLinkInvalidTitle asking the user to check and correct the address. Keep https:// untranslated."
+  },
+  "walletConnectTopicInUse": "This connection link clashes with a connection MyDoge already has. Get a new link from the dApp and try again.",
+  "@walletConnectTopicInUse": {
+    "description": "Error when a WalletConnect pairing link or QR code names a connection ID (topic) that MyDoge already uses for another dApp connection, so MyDoge refuses it rather than break that connection. The user should ask the dApp for a fresh link."
+  },
+  "walletConnectBusy": "MyDoge is still answering another connection request. Finish it, then open the new link again.",
+  "@walletConnectBusy": {
+    "description": "Error when a dApp's WalletConnect link opens MyDoge while MyDoge is still waiting for the user to answer another dApp's connection request opened from a link. Use the same word for connection request as the other WalletConnect strings."
+  },
+  "walletConnectWakeFailed": "MyDoge could not reach WalletConnect to load the dApp's request. Check your connection and open the link again.",
+  "@walletConnectWakeFailed": {
+    "description": "Error when a dApp opened MyDoge to show a pending WalletConnect request, but MyDoge could not connect to the WalletConnect relay to load it. Keep WalletConnect untranslated."
   }
 }

@@ -1271,5 +1271,8 @@
   "searchHttpsOnlyTitle": "Links mit http:// lassen sich nicht öffnen",
   "searchHttpsOnlyDesc": "Verwende einen Link mit https:// am Anfang.",
   "searchLinkInvalidTitle": "Diese Adresse lässt sich nicht öffnen",
-  "searchLinkInvalidDesc": "Prüfe, ob es eine öffentliche https://-Adresse ist, und versuche es erneut."
+  "searchLinkInvalidDesc": "Prüfe, ob es eine öffentliche https://-Adresse ist, und versuche es erneut.",
+  "walletConnectTopicInUse": "Dieser Verbindungslink kollidiert mit einer Verbindung, die MyDoge bereits hat. Hol dir einen neuen Link von der dApp und versuche es erneut.",
+  "walletConnectBusy": "MyDoge beantwortet noch eine andere Verbindungsanfrage. Schließe sie ab und öffne dann den neuen Link erneut.",
+  "walletConnectWakeFailed": "MyDoge konnte WalletConnect nicht erreichen, um die Anfrage der dApp zu laden. Prüfe deine Verbindung und öffne den Link erneut."
 }

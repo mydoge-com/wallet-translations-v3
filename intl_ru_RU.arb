@@ -3791,5 +3791,8 @@
   "searchHttpsOnlyTitle": "Нельзя открыть ссылки http://",
   "searchHttpsOnlyDesc": "MyDoge открывает только сайты https://.",
   "searchLinkInvalidTitle": "Нельзя открыть этот адрес",
-  "searchLinkInvalidDesc": "Проверьте, что это публичный адрес https://, и повторите попытку."
+  "searchLinkInvalidDesc": "Проверьте, что это публичный адрес https://, и повторите попытку.",
+  "walletConnectTopicInUse": "Эта ссылка для подключения конфликтует с подключением, которое уже есть в MyDoge. Получите новую ссылку в dApp и повторите попытку.",
+  "walletConnectBusy": "MyDoge всё ещё отвечает на другой запрос на подключение. Завершите его, затем снова откройте новую ссылку.",
+  "walletConnectWakeFailed": "MyDoge не удалось связаться с WalletConnect, чтобы загрузить запрос dApp. Проверьте подключение и снова откройте ссылку."
 }

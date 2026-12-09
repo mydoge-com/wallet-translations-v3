@@ -3791,5 +3791,8 @@
   "searchHttpsOnlyTitle": "Không thể mở liên kết http://",
   "searchHttpsOnlyDesc": "MyDoge chỉ mở các trang https://.",
   "searchLinkInvalidTitle": "Không thể mở địa chỉ này",
-  "searchLinkInvalidDesc": "Hãy kiểm tra đây có phải là địa chỉ https:// công khai không rồi thử lại."
+  "searchLinkInvalidDesc": "Hãy kiểm tra đây có phải là địa chỉ https:// công khai không rồi thử lại.",
+  "walletConnectTopicInUse": "Liên kết kết nối này xung đột với một kết nối mà MyDoge đã có. Hãy lấy liên kết mới từ dApp và thử lại.",
+  "walletConnectBusy": "MyDoge vẫn đang phản hồi một yêu cầu kết nối khác. Hãy hoàn tất yêu cầu đó, rồi mở lại liên kết mới.",
+  "walletConnectWakeFailed": "MyDoge không thể kết nối với WalletConnect để tải yêu cầu của dApp. Hãy kiểm tra kết nối và mở lại liên kết."
 }
