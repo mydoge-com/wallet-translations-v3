@@ -3050,5 +3050,14 @@
   "signInDoesNotMatchSavedAccount": "Cette connexion ne correspond pas au compte de cet appareil, elle n’a donc pas été utilisée. Reconnectez-vous avec le même compte et la même méthode de connexion qu’auparavant. Si c’est déjà ce que vous avez fait, contactez le support.",
   "connectXNotConnectedYet": "Pas encore connecté",
   "supportedNftsSocialWalletNote": "Votre Portefeuille DogeOS a sa propre phrase de départ et ses propres adresses. Les NFT d’un portefeuille Classic ou v2 sur les réseaux ci-dessus ne s’affichent que lorsque ce portefeuille est sélectionné. Sélectionnez-le avec le menu déroulant au-dessus de votre solde, ou importez sa phrase de départ s’il n’apparaît pas dans la liste.",
-  "migrateAssetsStillProcessing": "Votre migration est toujours en cours de traitement. Consultez son statut dans Activité."
+  "migrateAssetsStillProcessing": "Votre migration est toujours en cours de traitement. Consultez son statut dans Activité.",
+  "searchHint": "Rechercher des cryptos, NFT, dApps",
+  "searchHintWithLink": "Rechercher ou coller un lien",
+  "searchOpenSiteTitle": "Ouvrir {host} ?",
+  "searchUnlistedOffDesc": "Les dApps non répertoriées sont désactivées. Activez-les pour ouvrir des sites qui ne sont pas répertoriés dans MyDoge.",
+  "searchTurnOn": "Activer",
+  "searchHttpsOnlyTitle": "Impossible d’ouvrir les liens http://",
+  "searchHttpsOnlyDesc": "MyDoge n’ouvre que les sites https://.",
+  "searchLinkInvalidTitle": "Impossible d’ouvrir cette adresse",
+  "searchLinkInvalidDesc": "Vérifiez qu’il s’agit d’une adresse https:// publique, puis réessayez."
 }

@@ -1404,5 +1404,46 @@
   "migrateAssetsStillProcessing": "Your migration is still processing. Check Activity for its status.",
   "@migrateAssetsStillProcessing": {
     "description": "Shown after the v2-to-Social migration screen stops waiting (15 minutes) for the migration transfer to confirm. The transfer may still complete; the user can follow it in the Activity tab. Use the same word for Activity as the activity string and the same word for migration as migratingAssets."
+  },
+  "searchHint": "Search coins, NFTs, dApps",
+  "@searchHint": {
+    "description": "Placeholder in the home Search field. Use the same words for coins/NFTs/dApps as the other search strings."
+  },
+  "searchHintWithLink": "Search or paste a link",
+  "@searchHintWithLink": {
+    "description": "Placeholder in the home Search field when unlisted dApps are allowed: the field also opens a pasted website link."
+  },
+  "searchOpenSiteTitle": "Open {host}?",
+  "@searchOpenSiteTitle": {
+    "description": "Search result row title when the user typed a website address but unlisted dApps are off. {host} is the site's domain, e.g. ptsdshow.com.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "searchUnlistedOffDesc": "Unlisted dApps are off. Turn them on to open sites that aren't listed in MyDoge.",
+  "@searchUnlistedOffDesc": {
+    "description": "Search result row text under searchOpenSiteTitle. Use the same term for unlisted dApps as unlistedDappsToggle."
+  },
+  "searchTurnOn": "Turn on",
+  "@searchTurnOn": {
+    "description": "Short button on that row that turns on Allow unlisted dApps (after a confirmation)."
+  },
+  "searchHttpsOnlyTitle": "Can't open http:// links",
+  "@searchHttpsOnlyTitle": {
+    "description": "Search result row title when the user typed an insecure http:// address. Keep http:// untranslated."
+  },
+  "searchHttpsOnlyDesc": "MyDoge only opens https:// sites.",
+  "@searchHttpsOnlyDesc": {
+    "description": "Text under searchHttpsOnlyTitle. Keep https:// untranslated."
+  },
+  "searchLinkInvalidTitle": "Can't open this address",
+  "@searchLinkInvalidTitle": {
+    "description": "Search result row title when the typed website address can't be opened (not a public site, a space, a malformed character, or too long)."
+  },
+  "searchLinkInvalidDesc": "Check that it's a public https:// address and try again.",
+  "@searchLinkInvalidDesc": {
+    "description": "Text under searchLinkInvalidTitle asking the user to check and correct the address. Keep https:// untranslated."
   }
 }
