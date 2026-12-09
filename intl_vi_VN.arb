@@ -3782,5 +3782,8 @@
   "signInDoesNotMatchSavedAccount": "Lần đăng nhập này không khớp với tài khoản trên thiết bị này nên không được sử dụng. Hãy đăng nhập lại bằng cùng tài khoản và phương thức đăng nhập bạn đã dùng trước đó. Nếu bạn đã làm vậy, hãy liên hệ hỗ trợ.",
   "connectXNotConnectedYet": "Chưa kết nối",
   "supportedNftsSocialWalletNote": "Ví xã hội của bạn có cụm từ khôi phục và địa chỉ riêng. NFT của ví Classic hoặc v2 trên các mạng ở trên chỉ hiển thị khi ví đó được chọn. Hãy chuyển sang ví đó bằng menu thả xuống phía trên số dư, hoặc nhập cụm từ khôi phục của ví nếu ví không có trong danh sách.",
-  "migrateAssetsStillProcessing": "Quá trình di chuyển vẫn đang được xử lý. Kiểm tra trạng thái trong Hoạt động."
+  "migrateAssetsStillProcessing": "Quá trình di chuyển vẫn đang được xử lý. Kiểm tra trạng thái trong Hoạt động.",
+  "walletConnectTopicInUse": "Liên kết kết nối này xung đột với một kết nối mà MyDoge đã có. Hãy lấy liên kết mới từ dApp và thử lại.",
+  "walletConnectBusy": "MyDoge vẫn đang phản hồi một yêu cầu kết nối khác. Hãy hoàn tất yêu cầu đó, rồi mở lại liên kết mới.",
+  "walletConnectWakeFailed": "MyDoge không thể kết nối với WalletConnect để tải yêu cầu của dApp. Hãy kiểm tra kết nối và mở lại liên kết."
 }

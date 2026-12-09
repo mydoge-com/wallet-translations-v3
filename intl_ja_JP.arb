@@ -3050,5 +3050,8 @@
   "signInDoesNotMatchSavedAccount": "このログインはこのデバイスのアカウントと一致しないため、使用されませんでした。前回と同じアカウントとログイン方法でもう一度ログインしてください。同じアカウントとログイン方法でログインしてもうまくいかない場合は、サポートにお問い合わせください。",
   "connectXNotConnectedYet": "未接続",
   "supportedNftsSocialWalletNote": "DogeOS ウォレットには独自のシード フレーズとアドレスがあります。Classic や v2 のウォレットが上記のネットワークで保有する NFT は、そのウォレットを選択している間だけ表示されます。残高の上にあるドロップダウンで切り替えるか、一覧にない場合はそのシード フレーズをインポートしてください。",
-  "migrateAssetsStillProcessing": "移行はまだ処理中です。状況はアクティビティで確認できます。"
+  "migrateAssetsStillProcessing": "移行はまだ処理中です。状況はアクティビティで確認できます。",
+  "walletConnectTopicInUse": "この接続リンクは、MyDoge に既にある接続と競合しています。dApp から新しいリンクを取得して、もう一度お試しください。",
+  "walletConnectBusy": "MyDoge は別の接続リクエストに応答中です。それを完了してから、新しいリンクをもう一度開いてください。",
+  "walletConnectWakeFailed": "MyDoge は WalletConnect に接続できず、dApp のリクエストを読み込めませんでした。接続を確認して、リンクをもう一度開いてください。"
 }

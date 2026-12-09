@@ -3050,5 +3050,8 @@
   "signInDoesNotMatchSavedAccount": "Cette connexion ne correspond pas au compte de cet appareil, elle n’a donc pas été utilisée. Reconnectez-vous avec le même compte et la même méthode de connexion qu’auparavant. Si c’est déjà ce que vous avez fait, contactez le support.",
   "connectXNotConnectedYet": "Pas encore connecté",
   "supportedNftsSocialWalletNote": "Votre Portefeuille DogeOS a sa propre phrase de départ et ses propres adresses. Les NFT d’un portefeuille Classic ou v2 sur les réseaux ci-dessus ne s’affichent que lorsque ce portefeuille est sélectionné. Sélectionnez-le avec le menu déroulant au-dessus de votre solde, ou importez sa phrase de départ s’il n’apparaît pas dans la liste.",
-  "migrateAssetsStillProcessing": "Votre migration est toujours en cours de traitement. Consultez son statut dans Activité."
+  "migrateAssetsStillProcessing": "Votre migration est toujours en cours de traitement. Consultez son statut dans Activité.",
+  "walletConnectTopicInUse": "Ce lien de connexion entre en conflit avec une connexion que MyDoge a déjà. Obtenez un nouveau lien auprès de la dApp et réessayez.",
+  "walletConnectBusy": "MyDoge répond encore à une autre demande de connexion. Terminez-la, puis rouvrez le nouveau lien.",
+  "walletConnectWakeFailed": "MyDoge n’a pas pu joindre WalletConnect pour charger la demande de la dApp. Vérifiez votre connexion et rouvrez le lien."
 }

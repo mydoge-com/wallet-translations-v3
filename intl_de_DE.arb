@@ -1262,5 +1262,8 @@
   "signInDoesNotMatchSavedAccount": "Diese Anmeldung passt nicht zum Konto auf diesem Gerät und wurde daher nicht verwendet. Melde dich erneut mit demselben Konto und derselben Anmeldemethode wie zuvor an. Wenn du das getan hast, wende dich an den Support.",
   "connectXNotConnectedYet": "Noch nicht verbunden",
   "supportedNftsSocialWalletNote": "Deine Social Wallet hat eine eigene Seed-Phrase und eigene Adressen. NFTs einer Classic- oder v2-Wallet in den oben genannten Netzwerken werden nur angezeigt, wenn diese Wallet ausgewählt ist. Wechsle über das Dropdown über deinem Guthaben zu ihr oder importiere ihre Seed-Phrase, falls sie nicht aufgeführt ist.",
-  "migrateAssetsStillProcessing": "Deine Migration wird noch verarbeitet. Den Status findest du unter „Aktivität“."
+  "migrateAssetsStillProcessing": "Deine Migration wird noch verarbeitet. Den Status findest du unter „Aktivität“.",
+  "walletConnectTopicInUse": "Dieser Verbindungslink kollidiert mit einer Verbindung, die MyDoge bereits hat. Hol dir einen neuen Link von der dApp und versuche es erneut.",
+  "walletConnectBusy": "MyDoge beantwortet noch eine andere Verbindungsanfrage. Schließe sie ab und öffne dann den neuen Link erneut.",
+  "walletConnectWakeFailed": "MyDoge konnte WalletConnect nicht erreichen, um die Anfrage der dApp zu laden. Prüfe deine Verbindung und öffne den Link erneut."
 }
