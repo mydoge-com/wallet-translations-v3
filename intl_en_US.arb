@@ -1457,5 +1457,9 @@
   "walletConnectWakeFailed": "MyDoge could not reach WalletConnect to load the dApp's request. Check your connection and open the link again.",
   "@walletConnectWakeFailed": {
     "description": "Error when a dApp opened MyDoge to show a pending WalletConnect request, but MyDoge could not connect to the WalletConnect relay to load it. Keep WalletConnect untranslated."
+  },
+  "scanUnsupportedCode": "MyDoge can't open this QR code.",
+  "@scanUnsupportedCode": {
+    "description": "Error after the in-app QR scanner on the home screen reads a code MyDoge has no use for: not a wallet address, a dogecoin: payment request, a WalletConnect code, a link to a listed dApp or the faucet link. Keep MyDoge untranslated."
   }
 }
