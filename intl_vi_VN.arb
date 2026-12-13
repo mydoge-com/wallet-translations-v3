@@ -3664,6 +3664,8 @@
   "unlistedDappsOffOpenAgain": "Các dApp không được liệt kê đang tắt. Hãy bật Cho phép dApp không được liệt kê trong Cài đặt nâng cao, rồi mở lại liên kết này.",
   "unlistedDappUrlRejected": "Không thể mở URL này. Hãy dùng địa chỉ HTTPS công khai và bật Cho phép dApp không được liệt kê.",
   "unlistedDappLinkUnavailable": "Liên kết dApp này không khả dụng. Hãy kiểm tra Cho phép dApp không được liệt kê trong Cài đặt nâng cao.",
+  "dappLinkUnavailableTurnOnUnlisted": "Không thể mở dApp này từ liên kết. Để vẫn mở, hãy bật Cho phép dApp không được liệt kê trong Cài đặt nâng cao, rồi nhập địa chỉ của nó vào Tìm kiếm.",
+  "dappLinkUnavailableUseSearch": "Không thể mở dApp này từ liên kết. Để mở như một dApp không được liệt kê, hãy nhập địa chỉ của nó vào Tìm kiếm.",
   "tokenTransferredSuccess": "Đã chuyển {token} thành công! TxHash: {hash}...",
   "balancesMayBeOutOfDate": "Một số số dư có thể chưa được cập nhật.",
   "balancesDidNotLoad": "Không thể tải số dư.",

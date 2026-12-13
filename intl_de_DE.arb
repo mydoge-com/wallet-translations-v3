@@ -1144,6 +1144,8 @@
   "unlistedDappsOffOpenAgain": "Nicht gelistete dApps sind deaktiviert. Aktiviere „Nicht gelistete dApps zulassen“ in den erweiterten Einstellungen und öffne diesen Link dann erneut.",
   "unlistedDappUrlRejected": "Diese URL kann nicht geöffnet werden. Verwende eine öffentliche HTTPS-Adresse und aktiviere „Nicht gelistete dApps zulassen“.",
   "unlistedDappLinkUnavailable": "Dieser dApp-Link ist nicht verfügbar. Prüfe „Nicht gelistete dApps zulassen“ in den erweiterten Einstellungen.",
+  "dappLinkUnavailableTurnOnUnlisted": "Diese dApp lässt sich nicht über einen Link öffnen. Um sie trotzdem zu öffnen, aktiviere „Nicht gelistete dApps zulassen“ in den erweiterten Einstellungen und gib dann ihre Adresse in der Suche ein.",
+  "dappLinkUnavailableUseSearch": "Diese dApp lässt sich nicht über einen Link öffnen. Um sie als nicht gelistete dApp zu öffnen, gib ihre Adresse in der Suche ein.",
   "tokenTransferredSuccess": "{token} erfolgreich übertragen! TxHash: {hash}...",
   "balancesMayBeOutOfDate": "Einige Guthaben sind möglicherweise nicht aktuell.",
   "balancesDidNotLoad": "Guthaben konnten nicht geladen werden.",

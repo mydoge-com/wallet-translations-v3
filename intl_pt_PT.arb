@@ -3664,6 +3664,8 @@
   "unlistedDappsOffOpenAgain": "Os dApps não listados estão desativados. Ative Permitir dApps não listados nas configurações avançadas e abra este link novamente.",
   "unlistedDappUrlRejected": "Não foi possível abrir esta URL. Use um endereço HTTPS público e ative Permitir dApps não listados.",
   "unlistedDappLinkUnavailable": "Este link de dApp não está disponível. Verifique Permitir dApps não listados nas configurações avançadas.",
+  "dappLinkUnavailableTurnOnUnlisted": "Este dApp não pode ser aberto por um link. Para abri-lo mesmo assim, ative Permitir dApps não listados nas configurações avançadas e insira o endereço na Pesquisa.",
+  "dappLinkUnavailableUseSearch": "Este dApp não pode ser aberto por um link. Para abri-lo como dApp não listado, insira o endereço na Pesquisa.",
   "tokenTransferredSuccess": "{token} transferido com sucesso! TxHash: {hash}...",
   "balancesMayBeOutOfDate": "Alguns saldos podem estar desatualizados.",
   "balancesDidNotLoad": "Não foi possível carregar os saldos.",
