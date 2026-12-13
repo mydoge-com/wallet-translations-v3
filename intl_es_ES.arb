@@ -2864,7 +2864,7 @@
   "@changePIN": {
     "description": "Change PIN"
   },
-  "checkYourPIN": "Comprueba tu PIN",
+  "checkYourPIN": "Confirma tu PIN",
   "@checkYourPIN": {
     "description": "Check your PIN"
   },
@@ -3449,7 +3449,7 @@
   "balanceTokenQuantity": "Saldo: {quantity} {token}",
   "biometricAuthenticationLocked": "La autenticación biométrica está bloqueada. Inténtelo de nuevo más tarde o utilice otro método de desbloqueo.",
   "biometricAuthenticationNotSetUp": "La autenticación biométrica no está configurada. Primero agregue Face ID o una huella digital en la configuración del sistema.",
-  "biometricAuthenticationPermanentlyLocked": "La autenticación biométrica está bloqueada permanentemente. Utilice la contraseña de su dispositivo para desbloquearlo.",
+  "biometricAuthenticationPermanentlyLocked": "La autenticación biométrica está bloqueada. Usa el bloqueo de pantalla para desbloquear tu dispositivo.",
   "biometricAuthenticationUnavailable": "La autenticación biométrica no está disponible",
   "biometricAuthenticationUnavailableSetup": "La autenticación biométrica no está disponible. Asegúrese de que los datos biométricos estén configurados.",
   "biometricOnlyModeNotSupported": "El modo solo biométrico no es compatible",
@@ -3526,9 +3526,9 @@
   "passwordIncorrect": "La contraseña es incorrecta",
   "passwordsDoNotMatch": "Las contraseñas no coinciden",
   "pasteURI": "Pegar URI",
-  "pinAccessWalletDesc": "Este PIN se usará para acceder a tu wallet. Elígelo bien, fren.",
-  "pinResetSuccessful": "PIN reinicio exitoso",
-  "pinVerificationFailed": "Error en la verificación PIN",
+  "pinAccessWalletDesc": "Usa este PIN de 6 dígitos para desbloquear tu wallet.",
+  "pinResetSuccessful": "PIN cambiado",
+  "pinVerificationFailed": "PIN incorrecto.",
   "pleaseEnableCameraPermission": "Por favor habilite la cámara\npermiso",
   "pleaseVerifyIdentity": "Por favor verifica tu identidad",
   "questCompletedSocialWallet": "Misión completada. Su {amount} DOGE está en su Social Wallet.",
@@ -3798,6 +3798,8 @@
   "walletConnectBusy": "MyDoge todavía está respondiendo a otra solicitud de conexión. Termínala y vuelve a abrir el enlace nuevo.",
   "walletConnectWakeFailed": "MyDoge no ha podido conectar con WalletConnect para cargar la solicitud de la dApp. Revisa tu conexión y vuelve a abrir el enlace.",
   "scanUnsupportedCode": "MyDoge no puede abrir este código QR.",
+  "enterCurrentPIN": "Introduce tu PIN actual",
+  "pinsDoNotMatch": "Los PIN no coinciden.",
   "pinLockedTryAgainInSeconds": "{count, plural, one{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} segundo.} other{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} segundos.}}",
   "pinLockedTryAgainInMinutes": "{count, plural, one{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} minuto.} other{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} minutos.}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrecto. Te queda {count} intento antes de que se bloquee tu PIN.} other{PIN incorrecto. Te quedan {count} intentos antes de que se bloquee tu PIN.}}"

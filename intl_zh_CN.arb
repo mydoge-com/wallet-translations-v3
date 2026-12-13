@@ -2864,7 +2864,7 @@
   "@changePIN": {
     "description": "Change PIN"
   },
-  "checkYourPIN": "检查您的 PIN",
+  "checkYourPIN": "确认 PIN",
   "@checkYourPIN": {
     "description": "Check your PIN"
   },
@@ -3449,7 +3449,7 @@
   "balanceTokenQuantity": "余额：{quantity} {token}",
   "biometricAuthenticationLocked": "生物识别身份验证已锁定。请稍后重试或使用其他解锁方法。",
   "biometricAuthenticationNotSetUp": "未设置生物识别身份验证。首先在系统设置中添加Face ID或指纹。",
-  "biometricAuthenticationPermanentlyLocked": "生物识别身份验证被永久锁定。使用您的设备密码进行解锁。",
+  "biometricAuthenticationPermanentlyLocked": "生物识别已锁定。请使用设备的锁屏方式解锁。",
   "biometricAuthenticationUnavailable": "生物特征认证不可用",
   "biometricAuthenticationUnavailableSetup": "生物特征认证不可用。确保生物识别技术已设置。",
   "biometricOnlyModeNotSupported": "不支持仅生物识别模式",
@@ -3526,9 +3526,9 @@
   "passwordIncorrect": "密码不正确",
   "passwordsDoNotMatch": "密码不匹配",
   "pasteURI": "粘贴URI",
-  "pinAccessWalletDesc": "此 PIN 将用于访问你的钱包。请慎重选择，fren。",
-  "pinResetSuccessful": "PIN复位成功",
-  "pinVerificationFailed": "PIN验证失败",
+  "pinAccessWalletDesc": "使用此 6 位 PIN 解锁钱包。",
+  "pinResetSuccessful": "PIN 已更改",
+  "pinVerificationFailed": "PIN 错误。",
   "pleaseEnableCameraPermission": "请启用相机\n许可",
   "pleaseVerifyIdentity": "请验证您的身份",
   "questCompletedSocialWallet": "任务完成。您的 {amount} DOGE 位于您的 Social Wallet 中。",
@@ -3798,6 +3798,8 @@
   "walletConnectBusy": "MyDoge 仍在处理另一个连接请求。请先完成该请求，然后重新打开新链接。",
   "walletConnectWakeFailed": "MyDoge 无法连接 WalletConnect 来加载 dApp 的请求。请检查网络连接，然后重新打开链接。",
   "scanUnsupportedCode": "MyDoge 无法打开此二维码。",
+  "enterCurrentPIN": "输入当前 PIN",
+  "pinsDoNotMatch": "两次输入的 PIN 不一致。",
   "pinLockedTryAgainInSeconds": "{count, plural, other{PIN 错误次数过多。请在 {count} 秒后重试。}}",
   "pinLockedTryAgainInMinutes": "{count, plural, other{PIN 错误次数过多。请在 {count} 分钟后重试。}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN 错误。再输错 {count} 次，PIN 将被锁定。}}"

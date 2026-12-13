@@ -2864,7 +2864,7 @@
   "@changePIN": {
     "description": "Change PIN"
   },
-  "checkYourPIN": "Kiểm tra PIN của bạn",
+  "checkYourPIN": "Xác nhận PIN",
   "@checkYourPIN": {
     "description": "Check your PIN"
   },
@@ -3449,7 +3449,7 @@
   "balanceTokenQuantity": "Số dư: {quantity} {token}",
   "biometricAuthenticationLocked": "Xác thực sinh trắc học đã bị khóa. Vui lòng thử lại sau hoặc sử dụng phương pháp mở khóa khác.",
   "biometricAuthenticationNotSetUp": "Xác thực sinh trắc học chưa được thiết lập. Trước tiên, hãy thêm Face ID hoặc dấu vân tay vào cài đặt hệ thống.",
-  "biometricAuthenticationPermanentlyLocked": "Xác thực sinh trắc học bị khóa vĩnh viễn. Sử dụng mật khẩu thiết bị của bạn để mở khóa.",
+  "biometricAuthenticationPermanentlyLocked": "Xác thực sinh trắc học đã bị khóa. Hãy mở khóa thiết bị từ màn hình khóa.",
   "biometricAuthenticationUnavailable": "Xác thực sinh trắc học không có sẵn",
   "biometricAuthenticationUnavailableSetup": "Xác thực sinh trắc học không có sẵn. Đảm bảo sinh trắc học được thiết lập.",
   "biometricOnlyModeNotSupported": "Chế độ chỉ sinh trắc học không được hỗ trợ",
@@ -3526,9 +3526,9 @@
   "passwordIncorrect": "Mật khẩu không đúng",
   "passwordsDoNotMatch": "Mật khẩu không khớp",
   "pasteURI": "Dán URI",
-  "pinAccessWalletDesc": "PIN này sẽ được dùng để truy cập ví của bạn. Chọn thật cẩn thận, fren.",
-  "pinResetSuccessful": "Đặt lại PIN thành công",
-  "pinVerificationFailed": "Xác minh PIN không thành công",
+  "pinAccessWalletDesc": "Dùng PIN gồm 6 chữ số này để mở khóa ví.",
+  "pinResetSuccessful": "Đã đổi PIN",
+  "pinVerificationFailed": "PIN không đúng.",
   "pleaseEnableCameraPermission": "Vui lòng bật máy ảnh\nsự cho phép",
   "pleaseVerifyIdentity": "Vui lòng xác minh danh tính của bạn",
   "questCompletedSocialWallet": "Nhiệm vụ đã hoàn thành. {amount} DOGE của bạn nằm trong Social Wallet của bạn.",
@@ -3798,6 +3798,8 @@
   "walletConnectBusy": "MyDoge vẫn đang phản hồi một yêu cầu kết nối khác. Hãy hoàn tất yêu cầu đó, rồi mở lại liên kết mới.",
   "walletConnectWakeFailed": "MyDoge không thể kết nối với WalletConnect để tải yêu cầu của dApp. Hãy kiểm tra kết nối và mở lại liên kết.",
   "scanUnsupportedCode": "MyDoge không thể mở mã QR này.",
+  "enterCurrentPIN": "Nhập PIN hiện tại",
+  "pinsDoNotMatch": "PIN không khớp.",
   "pinLockedTryAgainInSeconds": "{count, plural, other{Bạn đã nhập sai PIN quá nhiều lần. Hãy thử lại sau {count} giây.}}",
   "pinLockedTryAgainInMinutes": "{count, plural, other{Bạn đã nhập sai PIN quá nhiều lần. Hãy thử lại sau {count} phút.}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN không đúng. Còn {count} lần thử trước khi PIN bị khóa.}}"

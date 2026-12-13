@@ -2864,7 +2864,7 @@
   "@changePIN": {
     "description": "Change PIN"
   },
-  "checkYourPIN": "Перевірте свій PIN",
+  "checkYourPIN": "Повторіть PIN",
   "@checkYourPIN": {
     "description": "Check your PIN"
   },
@@ -3449,7 +3449,7 @@
   "balanceTokenQuantity": "Баланс: {quantity} {token}",
   "biometricAuthenticationLocked": "Біометрична автентифікація заблокована. Спробуйте пізніше або скористайтеся іншим методом розблокування.",
   "biometricAuthenticationNotSetUp": "Біометрична автентифікація не налаштована. Спочатку додайте Face ID або відбиток пальця в налаштуваннях системи.",
-  "biometricAuthenticationPermanentlyLocked": "Біометрична автентифікація назавжди заблокована. Щоб розблокувати пристрій, використовуйте пароль.",
+  "biometricAuthenticationPermanentlyLocked": "Біометрію заблоковано. Розблокуйте пристрій на екрані блокування.",
   "biometricAuthenticationUnavailable": "Біометрична автентифікація недоступна",
   "biometricAuthenticationUnavailableSetup": "Біометрична автентифікація недоступна. Переконайтеся, що налаштовано біометричні дані.",
   "biometricOnlyModeNotSupported": "Лише біометричний режим не підтримується",
@@ -3526,9 +3526,9 @@
   "passwordIncorrect": "Пароль неправильний",
   "passwordsDoNotMatch": "Паролі не збігаються",
   "pasteURI": "Вставте URI",
-  "pinAccessWalletDesc": "Цей PIN використовуватиметься для доступу до гаманця. Обирай мудро, fren.",
-  "pinResetSuccessful": "PIN скидання успішно",
-  "pinVerificationFailed": "Не вдалося перевірити PIN",
+  "pinAccessWalletDesc": "Використовуйте цей шестизначний PIN для розблокування гаманця.",
+  "pinResetSuccessful": "PIN змінено",
+  "pinVerificationFailed": "Неправильний PIN.",
   "pleaseEnableCameraPermission": "Увімкніть камеру\nдозвіл",
   "pleaseVerifyIdentity": "Підтвердьте свою особу",
   "questCompletedSocialWallet": "Квест виконано. Ваш {amount} DOGE знаходиться у вашому Social Wallet.",
@@ -3798,6 +3798,8 @@
   "walletConnectBusy": "MyDoge ще відповідає на інший запит на підключення. Завершіть його, а потім знову відкрийте нове посилання.",
   "walletConnectWakeFailed": "MyDoge не вдалося зв’язатися з WalletConnect, щоб завантажити запит dApp. Перевірте підключення та знову відкрийте посилання.",
   "scanUnsupportedCode": "MyDoge не може відкрити цей QR-код.",
+  "enterCurrentPIN": "Введіть поточний PIN",
+  "pinsDoNotMatch": "PIN не збігаються.",
   "pinLockedTryAgainInSeconds": "{count, plural, one{Забагато неправильних PIN. Спробуйте знову через {count} секунду.} few{Забагато неправильних PIN. Спробуйте знову через {count} секунди.} many{Забагато неправильних PIN. Спробуйте знову через {count} секунд.} other{Забагато неправильних PIN. Спробуйте знову через {count} секунди.}}",
   "pinLockedTryAgainInMinutes": "{count, plural, one{Забагато неправильних PIN. Спробуйте знову через {count} хвилину.} few{Забагато неправильних PIN. Спробуйте знову через {count} хвилини.} many{Забагато неправильних PIN. Спробуйте знову через {count} хвилин.} other{Забагато неправильних PIN. Спробуйте знову через {count} хвилини.}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, one{Неправильний PIN. До блокування PIN залишилася {count} спроба.} few{Неправильний PIN. До блокування PIN залишилося {count} спроби.} many{Неправильний PIN. До блокування PIN залишилося {count} спроб.} other{Неправильний PIN. До блокування PIN залишилося {count} спроби.}}"
