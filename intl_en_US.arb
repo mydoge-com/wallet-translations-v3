@@ -1463,5 +1463,20 @@
   "scanUnsupportedCode": "MyDoge can't open this QR code.",
   "@scanUnsupportedCode": {
     "description": "Error after the in-app QR scanner on the home screen reads a code MyDoge has no use for: not a wallet address, a dogecoin: payment request, a WalletConnect code, a link to a listed dApp or the faucet link. Keep MyDoge untranslated."
+  },
+  "pinLockedTryAgainInSeconds": "{count, plural, one{Too many wrong PINs. Try again in {count} second.} other{Too many wrong PINs. Try again in {count} seconds.}}",
+  "@pinLockedTryAgainInSeconds": {
+    "description": "Error toast on the PIN screens (verify PIN, change PIN) after too many wrong PINs in a row have locked the PIN. {count} is the seconds left, 1 to 59; from a minute up the app shows pinLockedTryAgainInMinutes instead. 'PIN' is the app's 6-digit PIN, as in pinVerificationFailed.",
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "pinLockedTryAgainInMinutes": "{count, plural, one{Too many wrong PINs. Try again in {count} minute.} other{Too many wrong PINs. Try again in {count} minutes.}}",
+  "@pinLockedTryAgainInMinutes": {
+    "description": "Same toast as pinLockedTryAgainInSeconds, for a wait of a minute or more. {count} is the minutes left, rounded up, 1 to 60.",
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{Wrong PIN. {count} attempt left before your PIN locks.} other{Wrong PIN. {count} attempts left before your PIN locks.}}",
+  "@pinAttemptsLeftBeforeLock": {
+    "description": "Error toast on the PIN screens after a wrong PIN, when {count} more wrong PINs in a row will lock the PIN for a while. The app shows it when {count} is 1; other wrong PINs keep the plain failure message.",
+    "placeholders": {"count": {"type": "int"}}
   }
 }

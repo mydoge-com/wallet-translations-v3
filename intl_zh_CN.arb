@@ -3797,5 +3797,8 @@
   "walletConnectTopicInUse": "此连接链接与 MyDoge 已有的连接冲突。请从 dApp 获取新链接后重试。",
   "walletConnectBusy": "MyDoge 仍在处理另一个连接请求。请先完成该请求，然后重新打开新链接。",
   "walletConnectWakeFailed": "MyDoge 无法连接 WalletConnect 来加载 dApp 的请求。请检查网络连接，然后重新打开链接。",
-  "scanUnsupportedCode": "MyDoge 无法打开此二维码。"
+  "scanUnsupportedCode": "MyDoge 无法打开此二维码。",
+  "pinLockedTryAgainInSeconds": "{count, plural, other{PIN 错误次数过多。请在 {count} 秒后重试。}}",
+  "pinLockedTryAgainInMinutes": "{count, plural, other{PIN 错误次数过多。请在 {count} 分钟后重试。}}",
+  "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN 错误。再输错 {count} 次，PIN 将被锁定。}}"
 }

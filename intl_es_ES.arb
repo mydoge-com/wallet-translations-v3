@@ -3797,5 +3797,8 @@
   "walletConnectTopicInUse": "Este enlace de conexión choca con una conexión que MyDoge ya tiene. Obtén un enlace nuevo de la dApp e inténtalo de nuevo.",
   "walletConnectBusy": "MyDoge todavía está respondiendo a otra solicitud de conexión. Termínala y vuelve a abrir el enlace nuevo.",
   "walletConnectWakeFailed": "MyDoge no ha podido conectar con WalletConnect para cargar la solicitud de la dApp. Revisa tu conexión y vuelve a abrir el enlace.",
-  "scanUnsupportedCode": "MyDoge no puede abrir este código QR."
+  "scanUnsupportedCode": "MyDoge no puede abrir este código QR.",
+  "pinLockedTryAgainInSeconds": "{count, plural, one{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} segundo.} other{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} segundos.}}",
+  "pinLockedTryAgainInMinutes": "{count, plural, one{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} minuto.} other{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} minutos.}}",
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrecto. Te queda {count} intento antes de que se bloquee tu PIN.} other{PIN incorrecto. Te quedan {count} intentos antes de que se bloquee tu PIN.}}"
 }
