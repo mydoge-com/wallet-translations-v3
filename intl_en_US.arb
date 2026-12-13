@@ -1159,6 +1159,8 @@
   "unlistedDappsOffOpenAgain": "Unlisted dApps are off. Turn on Allow unlisted dApps in Advanced settings, then open this link again.",
   "unlistedDappUrlRejected": "Unable to open this URL. Use a public HTTPS address and enable Allow unlisted dApps.",
   "unlistedDappLinkUnavailable": "This dApp link is unavailable. Check Allow unlisted dApps in Advanced Settings.",
+  "dappLinkUnavailableTurnOnUnlisted": "This dApp can't be opened from a link. To open it anyway, turn on Allow unlisted dApps in Advanced Settings, then enter its address in Search.",
+  "dappLinkUnavailableUseSearch": "This dApp can't be opened from a link. To open it as an unlisted dApp, enter its address in Search.",
   "tokenTransferredSuccess": "{token} transferred successfully! TxHash: {hash}...",
   "balancesMayBeOutOfDate": "Some balances may be out of date.",
   "balancesDidNotLoad": "Balances didn't load.",
@@ -1400,6 +1402,67 @@
   "supportedNftsSocialWalletNote": "Your Social Wallet has its own seed phrase and addresses. A Classic or v2 wallet's NFTs on the networks above show only while that wallet is selected. Switch to it with the dropdown above your balance, or import its seed phrase if it isn't listed.",
   "@supportedNftsSocialWalletNote": {
     "description": "Added after supportedNftsDesc in the same bottom sheet, only while the Social Wallet is selected; 'the networks above' are the ones supportedNftsDesc lists. The Social Wallet has its own seed phrase, so its addresses differ from any Classic (seed-phrase) or MyDoge v2 wallet, and v2 migration moves only DOGE into it. Use the same name for the Social Wallet as the socialWallet string and the same term for seed phrase as viewSeedPhrase. Keep 'Classic' and 'v2' as they are. Must not say the user has another wallet, and must not promise that switching shows Doginals or DRC-20 tokens: only NFTs on the listed networks."
+  },
+  "migrateAssetsStillProcessing": "Your migration is still processing. Check Activity for its status.",
+  "@migrateAssetsStillProcessing": {
+    "description": "Shown after the v2-to-Social migration screen stops waiting (15 minutes) for the migration transfer to confirm. The transfer may still complete; the user can follow it in the Activity tab. Use the same word for Activity as the activity string and the same word for migration as migratingAssets."
+  },
+  "searchHint": "Search coins, NFTs, dApps",
+  "@searchHint": {
+    "description": "Placeholder in the home Search field. Use the same words for coins/NFTs/dApps as the other search strings."
+  },
+  "searchHintWithLink": "Search or paste a link",
+  "@searchHintWithLink": {
+    "description": "Placeholder in the home Search field when unlisted dApps are allowed: the field also opens a pasted website link."
+  },
+  "searchOpenSiteTitle": "Open {host}?",
+  "@searchOpenSiteTitle": {
+    "description": "Search result row title when the user typed a website address but unlisted dApps are off. {host} is the site's domain, e.g. ptsdshow.com.",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "searchUnlistedOffDesc": "Unlisted dApps are off. Turn them on to open sites that aren't listed in MyDoge.",
+  "@searchUnlistedOffDesc": {
+    "description": "Search result row text under searchOpenSiteTitle. Use the same term for unlisted dApps as unlistedDappsToggle."
+  },
+  "searchTurnOn": "Turn on",
+  "@searchTurnOn": {
+    "description": "Short button on that row that turns on Allow unlisted dApps (after a confirmation)."
+  },
+  "searchHttpsOnlyTitle": "Can't open http:// links",
+  "@searchHttpsOnlyTitle": {
+    "description": "Search result row title when the user typed an insecure http:// address. Keep http:// untranslated."
+  },
+  "searchHttpsOnlyDesc": "MyDoge only opens https:// sites.",
+  "@searchHttpsOnlyDesc": {
+    "description": "Text under searchHttpsOnlyTitle. Keep https:// untranslated."
+  },
+  "searchLinkInvalidTitle": "Can't open this address",
+  "@searchLinkInvalidTitle": {
+    "description": "Search result row title when the typed website address can't be opened (not a public site, a space, a malformed character, or too long)."
+  },
+  "searchLinkInvalidDesc": "Check that it's a public https:// address and try again.",
+  "@searchLinkInvalidDesc": {
+    "description": "Text under searchLinkInvalidTitle asking the user to check and correct the address. Keep https:// untranslated."
+  },
+  "walletConnectTopicInUse": "This connection link clashes with a connection MyDoge already has. Get a new link from the dApp and try again.",
+  "@walletConnectTopicInUse": {
+    "description": "Error when a WalletConnect pairing link or QR code names a connection ID (topic) that MyDoge already uses for another dApp connection, so MyDoge refuses it rather than break that connection. The user should ask the dApp for a fresh link."
+  },
+  "walletConnectBusy": "MyDoge is still answering another connection request. Finish it, then open the new link again.",
+  "@walletConnectBusy": {
+    "description": "Error when a dApp's WalletConnect link opens MyDoge while MyDoge is still waiting for the user to answer another dApp's connection request opened from a link. Use the same word for connection request as the other WalletConnect strings."
+  },
+  "walletConnectWakeFailed": "MyDoge could not reach WalletConnect to load the dApp's request. Check your connection and open the link again.",
+  "@walletConnectWakeFailed": {
+    "description": "Error when a dApp opened MyDoge to show a pending WalletConnect request, but MyDoge could not connect to the WalletConnect relay to load it. Keep WalletConnect untranslated."
+  },
+  "scanUnsupportedCode": "MyDoge can't open this QR code.",
+  "@scanUnsupportedCode": {
+    "description": "Error after the in-app QR scanner on the home screen reads a code MyDoge has no use for: not a wallet address, a dogecoin: payment request, a WalletConnect code, a link to a listed dApp or the faucet link. Keep MyDoge untranslated."
   },
   "pinLockedTryAgainInSeconds": "{count, plural, one{Too many wrong PINs. Try again in {count} second.} other{Too many wrong PINs. Try again in {count} seconds.}}",
   "@pinLockedTryAgainInSeconds": {
