@@ -3784,6 +3784,7 @@
   "signInDoesNotMatchSavedAccount": "Lần đăng nhập này không khớp với tài khoản trên thiết bị này nên không được sử dụng. Hãy đăng nhập lại bằng cùng tài khoản và phương thức đăng nhập bạn đã dùng trước đó. Nếu bạn đã làm vậy, hãy liên hệ hỗ trợ.",
   "connectXNotConnectedYet": "Chưa kết nối",
   "supportedNftsSocialWalletNote": "Ví xã hội của bạn có cụm từ khôi phục và địa chỉ riêng. NFT của ví Classic hoặc v2 trên các mạng ở trên chỉ hiển thị khi ví đó được chọn. Hãy chuyển sang ví đó bằng menu thả xuống phía trên số dư, hoặc nhập cụm từ khôi phục của ví nếu ví không có trong danh sách.",
+  "supportedNftsDoginalsAccess": "Để xem hoặc gửi Doginals hay token DRC-20, hãy khôi phục cụm từ khôi phục của ví đang giữ chúng trong một ứng dụng ví có hỗ trợ chúng.",
   "migrateAssetsStillProcessing": "Quá trình di chuyển vẫn đang được xử lý. Kiểm tra trạng thái trong Hoạt động.",
   "searchHint": "Tìm coin, NFT, dApp",
   "searchHintWithLink": "Tìm kiếm hoặc dán liên kết",
