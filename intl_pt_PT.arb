@@ -3757,6 +3757,8 @@
   "passkeyAdded": "Adicionada {when}",
   "xSignInRejected": "Não foi possível iniciar sessão com o X. Inicie sessão com o X novamente.",
   "xConnectedTipArrivesAfterSenderConfirms": "X ligado. Um MyDogeTip enviado para si no X chega assim que o remetente o confirmar na app MyDoge.",
+  "xLinkLostTitle": "O X já não está ligado",
+  "xLinkLostDesc": "@{handle} já não está ligado a esta carteira. Foi desligado ou ligado a outra conta MyDoge. Os MyDogeTips enviados para @{handle} só chegam a esta carteira quando voltar a ligar o X.",
   "relativeJustNow": "há instantes",
   "relativeMinutesAgo": "{count, plural, one{há um minuto} other{há {count} minutos}}",
   "relativeHoursAgo": "{count, plural, one{há uma hora} other{há {count} horas}}",

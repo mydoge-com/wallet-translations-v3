@@ -3757,6 +3757,8 @@
   "passkeyAdded": "Đã thêm: {when}",
   "xSignInRejected": "Không thể đăng nhập bằng X. Vui lòng bắt đầu lại quá trình đăng nhập bằng X.",
   "xConnectedTipArrivesAfterSenderConfirms": "Đã kết nối X. MyDogeTip gửi cho bạn trên X sẽ đến khi người gửi xác nhận trong ứng dụng MyDoge của họ.",
+  "xLinkLostTitle": "X không còn được kết nối",
+  "xLinkLostDesc": "@{handle} không còn được kết nối với ví này. Tài khoản đã bị ngắt kết nối hoặc được kết nối với một tài khoản MyDoge khác. MyDogeTip gửi tới @{handle} sẽ không đến ví này cho đến khi bạn kết nối lại X.",
   "relativeJustNow": "vừa xong",
   "relativeMinutesAgo": "{count, plural, other{{count} phút trước}}",
   "relativeHoursAgo": "{count, plural, other{{count} giờ trước}}",

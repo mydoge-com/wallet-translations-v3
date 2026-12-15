@@ -3025,6 +3025,8 @@
   "passkeyAdded": "追加: {when}",
   "xSignInRejected": "X でログインできませんでした。X でのログインを最初からやり直してください。",
   "xConnectedTipArrivesAfterSenderConfirms": "X を接続しました。X で送られた MyDogeTip は、送信者が MyDoge アプリで確認すると届きます。",
+  "xLinkLostTitle": "X の接続が解除されました",
+  "xLinkLostDesc": "@{handle} はこのウォレットに接続されていません。接続が解除されたか、別の MyDoge アカウントに接続されています。X を再度接続するまで、@{handle} 宛ての MyDogeTip はこのウォレットに届きません。",
   "relativeJustNow": "たった今",
   "relativeMinutesAgo": "{count, plural, other{{count}分前}}",
   "relativeHoursAgo": "{count, plural, other{{count}時間前}}",
