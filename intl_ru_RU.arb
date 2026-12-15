@@ -3757,6 +3757,8 @@
   "passkeyAdded": "Добавлен {when}",
   "xSignInRejected": "Не удалось войти через X. Начните вход через X заново.",
   "xConnectedTipArrivesAfterSenderConfirms": "X подключён. MyDogeTip, отправленный вам в X, придёт, когда отправитель подтвердит его в своём приложении MyDoge.",
+  "xLinkLostTitle": "X больше не подключён",
+  "xLinkLostDesc": "@{handle} больше не подключён к этому кошельку. Его отключили или подключили к другому аккаунту MyDoge. MyDogeTips для @{handle} не будут приходить на этот кошелёк, пока вы снова не подключите X.",
   "relativeJustNow": "только что",
   "relativeMinutesAgo": "{count, plural, one{{count} минуту назад} few{{count} минуты назад} many{{count} минут назад} other{{count} минуты назад}}",
   "relativeHoursAgo": "{count, plural, one{{count} час назад} few{{count} часа назад} many{{count} часов назад} other{{count} часа назад}}",
