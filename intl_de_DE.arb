@@ -1237,6 +1237,8 @@
   "passkeyAdded": "Hinzugefügt: {when}",
   "xSignInRejected": "Wir konnten dich nicht mit X anmelden. Bitte starte die Anmeldung mit X erneut.",
   "xConnectedTipArrivesAfterSenderConfirms": "X verbunden. Ein MyDogeTip, der dir auf X gesendet wurde, kommt an, sobald der Absender ihn in seiner MyDoge-App bestätigt.",
+  "xLinkLostTitle": "X ist nicht mehr verbunden",
+  "xLinkLostDesc": "@{handle} ist nicht mehr mit dieser Wallet verbunden. Die Verbindung wurde getrennt oder mit einem anderen MyDoge-Konto hergestellt. MyDogeTips an @{handle} erreichen diese Wallet erst wieder, wenn du X erneut verbindest.",
   "relativeJustNow": "gerade eben",
   "relativeMinutesAgo": "{count, plural, one{vor einer Minute} other{vor {count} Minuten}}",
   "relativeHoursAgo": "{count, plural, one{vor einer Stunde} other{vor {count} Stunden}}",

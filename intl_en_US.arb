@@ -1264,6 +1264,15 @@
     "description": "Login error when the Relay rejects an X sign-in. It must not suggest another sign-in method: the rejection can be an upstream failure, not an account conflict."
   },
   "xConnectedTipArrivesAfterSenderConfirms": "X connected. A MyDogeTip sent to you on X arrives once the sender confirms it in their MyDoge app.",
+  "xLinkLostTitle": "X is no longer connected",
+  "@xLinkLostTitle": {
+    "description": "Title of the Wallet-tab sheet shown once when the X account this MyDoge account had connected for MyDogeTip is no longer connected to it. Keep X untranslated."
+  },
+  "xLinkLostDesc": "@{handle} is no longer connected to this wallet. It was disconnected, or connected to another MyDoge account. MyDogeTips sent to @{handle} won't reach this wallet until you connect X again.",
+  "@xLinkLostDesc": {
+    "description": "Body of the sheet shown when the X account connected for MyDogeTip is no longer connected to this MyDoge account: it was disconnected elsewhere, or the same X account was connected to another MyDoge account (an X account connects to one MyDoge account at a time). {handle} is the X username without the @. Keep MyDoge, MyDogeTip and X untranslated.",
+    "placeholders": {"handle": {"type": "String"}}
+  },
   "relativeJustNow": "just now",
   "relativeMinutesAgo": "{count, plural, one{a minute ago} other{{count} minutes ago}}",
   "@relativeMinutesAgo": {

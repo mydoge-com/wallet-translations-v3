@@ -3025,6 +3025,8 @@
   "passkeyAdded": "Ajouté {when}",
   "xSignInRejected": "Nous n’avons pas pu vous connecter avec X. Veuillez relancer la connexion avec X.",
   "xConnectedTipArrivesAfterSenderConfirms": "X connecté. Un MyDogeTip qui vous a été envoyé sur X arrive dès que l'expéditeur le confirme dans son app MyDoge.",
+  "xLinkLostTitle": "X n'est plus connecté",
+  "xLinkLostDesc": "@{handle} n'est plus connecté à ce portefeuille. Il a été déconnecté ou connecté à un autre compte MyDoge. Les MyDogeTips envoyés à @{handle} n'arriveront pas sur ce portefeuille tant que vous n'aurez pas reconnecté X.",
   "relativeJustNow": "à l’instant",
   "relativeMinutesAgo": "{count, plural, one{il y a une minute} other{il y a {count} minutes}}",
   "relativeHoursAgo": "{count, plural, one{il y a une heure} other{il y a {count} heures}}",
