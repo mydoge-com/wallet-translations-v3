@@ -1498,8 +1498,8 @@
   "@secureHardwareUnavailableTitle": {
     "description": "Title shown over the launch screen when the app cannot start because the device reports no secure hardware for the account key."
   },
-  "secureHardwareUnavailableDesc": "MyDoge protects your account with this device's secure hardware, but couldn't use it. Restart your device, then open MyDoge again.\n\nIf you still see this message, use MyDoge on another device. Don't delete this app unless you've backed up the seed phrase of every wallet in it.",
+  "secureHardwareUnavailableDesc": "MyDoge protects your account with this device's secure hardware, but couldn't use it. Restart your device, then open MyDoge again.\n\nIf you still see this message, open MyDoge on another device and sign in with the same account to use your Social Wallet.\n\nDon't delete this app unless you've backed up the seed phrase of every Classic or v2 wallet in it.",
   "@secureHardwareUnavailableDesc": {
-    "description": "Body under secureHardwareUnavailableTitle. The warning matters: deleting the app also deletes wallets that exist only on this device. The button below it is contactSupport."
+    "description": "Body under secureHardwareUnavailableTitle. The warning matters: deleting the app also deletes Classic and v2 wallets that exist only on this device. Use the same name for the Social Wallet as the socialWallet string. The button below it is contactSupport."
   }
 }

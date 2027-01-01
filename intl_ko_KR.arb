@@ -3807,5 +3807,5 @@
   "pinLockedTryAgainInMinutes": "{count, plural, other{PIN을 너무 많이 잘못 입력했습니다. {count}분 후에 다시 시도하세요.}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN이 올바르지 않습니다. {count}번 더 틀리면 PIN이 잠깁니다.}}",
   "secureHardwareUnavailableTitle": "이 기기에서는 MyDoge를 열 수 없습니다",
-  "secureHardwareUnavailableDesc": "MyDoge는 이 기기의 보안 하드웨어로 계정을 보호하지만, 이를 사용할 수 없었습니다. 기기를 다시 시작한 후 MyDoge를 다시 열어 주세요.\n\n이 메시지가 계속 표시되면 다른 기기에서 MyDoge를 사용하세요. 앱에 있는 모든 지갑의 시드 문구를 백업하기 전에는 이 앱을 삭제하지 마세요."
+  "secureHardwareUnavailableDesc": "MyDoge는 이 기기의 보안 하드웨어로 계정을 보호하지만, 이를 사용할 수 없었습니다. 기기를 다시 시작한 후 MyDoge를 다시 열어 주세요.\n\n이 메시지가 계속 표시되면 다른 기기에서 MyDoge를 열고 같은 계정으로 로그인하여 소셜 지갑을 사용하세요.\n\n앱에 있는 모든 Classic 및 v2 지갑의 시드 문구를 백업하기 전에는 이 앱을 삭제하지 마세요."
 }

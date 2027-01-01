@@ -3075,5 +3075,5 @@
   "pinLockedTryAgainInMinutes": "{count, plural, other{PIN の入力ミスが多すぎます。{count}分後にもう一度お試しください。}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN が違います。あと{count}回間違えると PIN がロックされます。}}",
   "secureHardwareUnavailableTitle": "このデバイスでは MyDoge を開けません",
-  "secureHardwareUnavailableDesc": "MyDoge はこのデバイスのセキュアハードウェアでアカウントを保護しますが、使用できませんでした。デバイスを再起動してから、もう一度 MyDoge を開いてください。\n\nこのメッセージが引き続き表示される場合は、別のデバイスで MyDoge をご利用ください。アプリ内のすべてのウォレットのシードフレーズをバックアップするまで、このアプリを削除しないでください。"
+  "secureHardwareUnavailableDesc": "MyDoge はこのデバイスのセキュアハードウェアでアカウントを保護しますが、使用できませんでした。デバイスを再起動してから、もう一度 MyDoge を開いてください。\n\nこのメッセージが引き続き表示される場合は、別のデバイスで MyDoge を開き、同じアカウントでサインインして DogeOS ウォレットをご利用ください。\n\nアプリ内のすべての Classic および v2 ウォレットのシードフレーズをバックアップするまで、このアプリを削除しないでください。"
 }

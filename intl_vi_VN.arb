@@ -3807,5 +3807,5 @@
   "pinLockedTryAgainInMinutes": "{count, plural, other{Bạn đã nhập sai PIN quá nhiều lần. Hãy thử lại sau {count} phút.}}",
   "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN không đúng. Còn {count} lần thử trước khi PIN bị khóa.}}",
   "secureHardwareUnavailableTitle": "Không thể mở MyDoge trên thiết bị này",
-  "secureHardwareUnavailableDesc": "MyDoge bảo vệ tài khoản của bạn bằng phần cứng bảo mật của thiết bị này nhưng không thể sử dụng phần cứng đó. Hãy khởi động lại thiết bị rồi mở lại MyDoge.\n\nNếu vẫn thấy thông báo này, hãy dùng MyDoge trên thiết bị khác. Đừng xóa ứng dụng này trừ khi bạn đã sao lưu cụm từ khôi phục của mọi ví trong đó."
+  "secureHardwareUnavailableDesc": "MyDoge bảo vệ tài khoản của bạn bằng phần cứng bảo mật của thiết bị này nhưng không thể sử dụng phần cứng đó. Hãy khởi động lại thiết bị rồi mở lại MyDoge.\n\nNếu vẫn thấy thông báo này, hãy mở MyDoge trên thiết bị khác và đăng nhập bằng cùng tài khoản để dùng Ví xã hội.\n\nĐừng xóa ứng dụng này trừ khi bạn đã sao lưu cụm từ khôi phục của mọi ví Classic hoặc v2 trong đó."
 }
