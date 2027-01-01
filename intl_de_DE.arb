@@ -1285,5 +1285,7 @@
   "pinsDoNotMatch": "Die PINs stimmen nicht überein.",
   "pinLockedTryAgainInSeconds": "{count, plural, one{Zu viele falsche PINs. Versuche es in {count} Sekunde erneut.} other{Zu viele falsche PINs. Versuche es in {count} Sekunden erneut.}}",
   "pinLockedTryAgainInMinutes": "{count, plural, one{Zu viele falsche PINs. Versuche es in {count} Minute erneut.} other{Zu viele falsche PINs. Versuche es in {count} Minuten erneut.}}",
-  "pinAttemptsLeftBeforeLock": "{count, plural, one{Falsche PIN. Noch {count} Versuch, bevor deine PIN gesperrt wird.} other{Falsche PIN. Noch {count} Versuche, bevor deine PIN gesperrt wird.}}"
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{Falsche PIN. Noch {count} Versuch, bevor deine PIN gesperrt wird.} other{Falsche PIN. Noch {count} Versuche, bevor deine PIN gesperrt wird.}}",
+  "secureHardwareUnavailableTitle": "MyDoge kann auf diesem Gerät nicht geöffnet werden",
+  "secureHardwareUnavailableDesc": "MyDoge schützt dein Konto mit der sicheren Hardware dieses Geräts, konnte sie aber nicht verwenden. Starte dein Gerät neu und öffne MyDoge dann erneut.\n\nWenn du diese Meldung weiterhin siehst, öffne MyDoge auf einem anderen Gerät und melde dich mit demselben Konto an, um deine Social Wallet zu verwenden.\n\nLösche diese App nur, wenn du die Seed-Phrase jeder darin enthaltenen Classic- oder v2-Wallet gesichert hast."
 }
