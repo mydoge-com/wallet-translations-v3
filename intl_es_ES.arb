@@ -3805,5 +3805,7 @@
   "pinsDoNotMatch": "Los PIN no coinciden.",
   "pinLockedTryAgainInSeconds": "{count, plural, one{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} segundo.} other{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} segundos.}}",
   "pinLockedTryAgainInMinutes": "{count, plural, one{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} minuto.} other{Demasiados PIN incorrectos. Inténtalo de nuevo en {count} minutos.}}",
-  "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrecto. Te queda {count} intento antes de que se bloquee tu PIN.} other{PIN incorrecto. Te quedan {count} intentos antes de que se bloquee tu PIN.}}"
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrecto. Te queda {count} intento antes de que se bloquee tu PIN.} other{PIN incorrecto. Te quedan {count} intentos antes de que se bloquee tu PIN.}}",
+  "secureHardwareUnavailableTitle": "MyDoge no se puede abrir en este dispositivo",
+  "secureHardwareUnavailableDesc": "MyDoge protege tu cuenta con el hardware seguro de este dispositivo, pero no pudo usarlo. Reinicia el dispositivo y vuelve a abrir MyDoge.\n\nSi sigues viendo este mensaje, usa MyDoge en otro dispositivo. No elimines esta aplicación a menos que tengas una copia de seguridad de la frase semilla de cada billetera que contiene."
 }

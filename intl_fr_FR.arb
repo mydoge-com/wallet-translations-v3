@@ -3073,5 +3073,7 @@
   "pinsDoNotMatch": "Les PIN ne correspondent pas.",
   "pinLockedTryAgainInSeconds": "{count, plural, one{Trop de PIN incorrects. Réessayez dans {count} seconde.} other{Trop de PIN incorrects. Réessayez dans {count} secondes.}}",
   "pinLockedTryAgainInMinutes": "{count, plural, one{Trop de PIN incorrects. Réessayez dans {count} minute.} other{Trop de PIN incorrects. Réessayez dans {count} minutes.}}",
-  "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrect. Il vous reste {count} essai avant le blocage de votre PIN.} other{PIN incorrect. Il vous reste {count} essais avant le blocage de votre PIN.}}"
+  "pinAttemptsLeftBeforeLock": "{count, plural, one{PIN incorrect. Il vous reste {count} essai avant le blocage de votre PIN.} other{PIN incorrect. Il vous reste {count} essais avant le blocage de votre PIN.}}",
+  "secureHardwareUnavailableTitle": "MyDoge ne peut pas s'ouvrir sur cet appareil",
+  "secureHardwareUnavailableDesc": "MyDoge protège votre compte avec le matériel sécurisé de cet appareil, mais n'a pas pu l'utiliser. Redémarrez votre appareil, puis rouvrez MyDoge.\n\nSi ce message s'affiche toujours, utilisez MyDoge sur un autre appareil. Ne supprimez pas cette application sans avoir sauvegardé la phrase de récupération de chaque portefeuille qu'elle contient."
 }

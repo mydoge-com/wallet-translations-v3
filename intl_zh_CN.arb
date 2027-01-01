@@ -3805,5 +3805,7 @@
   "pinsDoNotMatch": "两次输入的 PIN 不一致。",
   "pinLockedTryAgainInSeconds": "{count, plural, other{PIN 错误次数过多。请在 {count} 秒后重试。}}",
   "pinLockedTryAgainInMinutes": "{count, plural, other{PIN 错误次数过多。请在 {count} 分钟后重试。}}",
-  "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN 错误。再输错 {count} 次，PIN 将被锁定。}}"
+  "pinAttemptsLeftBeforeLock": "{count, plural, other{PIN 错误。再输错 {count} 次，PIN 将被锁定。}}",
+  "secureHardwareUnavailableTitle": "MyDoge 无法在此设备上打开",
+  "secureHardwareUnavailableDesc": "MyDoge 使用此设备的安全硬件保护您的账户，但未能使用该硬件。请重启设备，然后重新打开 MyDoge。\n\n如果仍然看到此消息，请在其他设备上使用 MyDoge。在备份此应用中每个钱包的助记词之前，请勿删除此应用。"
 }

@@ -1493,5 +1493,13 @@
   "@pinAttemptsLeftBeforeLock": {
     "description": "Error toast on the PIN screens after a wrong PIN, when {count} more wrong PINs in a row will lock the PIN for a while. The app shows it when {count} is 1; other wrong PINs keep the plain failure message.",
     "placeholders": {"count": {"type": "int"}}
+  },
+  "secureHardwareUnavailableTitle": "MyDoge can't open on this device",
+  "@secureHardwareUnavailableTitle": {
+    "description": "Title shown over the launch screen when the app cannot start because the device reports no secure hardware for the account key."
+  },
+  "secureHardwareUnavailableDesc": "MyDoge protects your account with this device's secure hardware, but couldn't use it. Restart your device, then open MyDoge again.\n\nIf you still see this message, use MyDoge on another device. Don't delete this app unless you've backed up the seed phrase of every wallet in it.",
+  "@secureHardwareUnavailableDesc": {
+    "description": "Body under secureHardwareUnavailableTitle. The warning matters: deleting the app also deletes wallets that exist only on this device. The button below it is contactSupport."
   }
 }
